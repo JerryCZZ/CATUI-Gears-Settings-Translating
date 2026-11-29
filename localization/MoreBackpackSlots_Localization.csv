@@ -1,6 +1,6 @@
-Key,File,Type,UsedInMainMenu,NoTranslate,english,polish
+Key,File,Type,UsedInMainMenu,NoTranslate,english
 MBS_Tab,UI,ModSettings,,,More Backpack Slots,
-MBS_Category,UI,ModSettings,,,Backpack,Plecak
+MBS_Category,UI,ModSettings,,,Backpack,
 MBS_ExtraSlots,UI,ModSettings,,,Extra Backpack Slots,
 MBS_ExtraSlotsDesc,UI,ModSettings,,,Number of slots added to the backpack.\n\n[CC0404]MOVE ITEMS OUT OF THE EXTRA SLOTS BEFORE LOWERING THIS VALUE.\n\nMULTIPLAYER: ALL PLAYERS MUST HAVE A SAME VALUE OF SLOTS [FFAD1F](Tested different values but I can't guarantee that they'll work perfectly.),
 MBS_ExtraSlotsUnencumbered,UI,ModSettings,,,Extra Slots Without Encumbrance,
