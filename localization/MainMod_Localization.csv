@@ -1,0 +1,158 @@
+Key,File,Type,UsedInMainMenu,NoTranslate,english
+ObjectiveStayWithin_keyword,Quest,Keywords,,,Stay Within
+ObjectiveClearAreas_keyword,Quest,Keywords,,,Clear Areas:
+ObjectiveTalkToTrader_keyword,Quest,Keywords,,,Talk to Trader
+# From AGF Text Highlighting
+# 43CF7C = 绿色
+# FF5252 = 红色
+# FFAD1F = 屎黄色
+# DECEA3 = 任务色
+inactiveBlockPrompt,,Block prompt,,,[FF5252](Inactive)[-] {0}
+itemTooltipFocusedOne,UI,Use Prompt,,,[43CF7C]{0}[-] Collect: [FFAD1F]{1}[-]
+itemTooltipFocusedSeveral,UI,Use Prompt,,,[43CF7C]{0}[-] Collect: {2} of {1}
+lootEntity,UI,Use Prompt,,,[43CF7C]{0}[-] Search {1} [43CF7C](Untouched)
+lootItem,,Pick up prompt,,,Press [43CF7C]{0}[-] to pick up [FFAD1F]{1}[-]
+lootTooltipEmpty,UI,Use Prompt,,,{1} [FFAD1F](Empty)
+lootTooltipNew,UI,Use Prompt,,,[43CF7C]{0}[-] Search {1} [43CF7C](Untouched)
+lootTooltipTouched,UI,Use Prompt,,,[43CF7C]{0}[-] Search {1} 
+npcTooltipTalk,UI,Tooltip,,,Press [43CF7C]{0}[-] to talk to [FFAD1F]{1}[-]
+pickupCrops,UI,HUD,,,Press [43CF7C]{{0}}[-] to pick up: [FFAD1F]{0}[43CF7C]{1}
+pickupPrompt,UI,HUD,,,Press [43CF7C]{{0}}[-] to pick up: [FFAD1F]{0}[-]
+questBlockActivate,UI,Use Prompt,,,Press [43CF7C]{{0}}[-] to Activate: [FFAD1F]{1}[-]
+questRallyActivate,UI,Use Prompt,,,Press {{0}} to Start Quest: [FFAD1F]{1}[-]
+tooltipInteract,UI,Use Prompt,,,Hold [43CF7C]{0}[-] to interact with [FFAD1F]{1}[-]
+tooltipJammed,UI,Menu,,,[43CF7C]{0}[-] Use {1} [FF5252](Jammed)
+tooltipLocked,UI,Menu,,,[43CF7C]{0}[-] Use {1} [FF5252](Locked)
+tooltipUnlocked,UI,Menu,,,[43CF7C]{0}[-] Use {1} [43CF7C](Unlocked)
+turretPickUp,UI,HUD,,,[FFAD1F]Pick up Turret
+useBlock,UI,Menu,,,[43CF7C]{0}[-] Use [FFAD1F]{1}[-]
+useCampfire,UI,HUD,,,Press [43CF7C]{0}[-] to use
+useForge,UI,HUD,,,Press [43CF7C]{0}[-] to use
+useSecureDoor,UI,HUD,,,Press [43CF7C]{0}[-] to open
+useSwitchLightOff,UI,Menu,,,[43CF7C]{0}[-] Switch light [FFAD1F]OFF[-]
+useSwitchLightOn,UI,Menu,,,[43CF7C]{0}[-] Switch light [FFAD1F]ON[-]
+useWorkstation,UI,HUD,,,Press [43CF7C]{0}[-] to use
+vendingMachineActivate,UI,Use Prompt,,,[43CF7C]{0}[-] to interact with [FFAD1F]{1}[-]
+
+quest_buried_supplies_response,Quest,Quest Info,,,Buried Supplies ([DECEA3]{treasure.distance} {treasure.direction}[-])
+quest_clear_response,Quest,Quest Info,,,Clear Zombies ([DECEA3]{poi.distance} {poi.direction}[-]) [FFAD1F]{poi.name}[-]
+quest_fetch_clear_response,Quest,Quest Info,,,Fetch / Clear ([DECEA3]{poi.distance} {poi.direction}[-])  [FFAD1F]{poi.name}[-]
+quest_fetch_response,Quest,Quest Info,,,Fetch ([DECEA3]{poi.distance} {poi.direction}[-]) [FFAD1F]{poi.name}[-]
+quest_next_trader_description,Quest,Quest Info,,,Head to [DECEA3]{goto.name}[-] and open a new trade route.
+quest_next_trader_response,Quest,Quest Info,,,Opening Trade Routes ([DECEA3]{goto.distance} {goto.direction}[-])
+quest_restore_power_response,Quest,Quest Info,,,[FF5252][Night Only][-] Restore Power ([DECEA3]{poi.distance} {poi.direction}[-]) [FFAD1F]{poi.name}[-]
+quest_infestation_response,Quest,Quest Info,,,Infested Clear ([DECEA3]{poi.distance} {poi.direction}[-]) [FFAD1F]{poi.name}[-]
+
+CATUI_ModSettingsGeneral,UI,ModSettings,,,General
+CATUI_ModSettingsCategory,UI,ModSettings,,,General
+CATUI_LocalLoadEnabled,UI,ModSettings,,,Local Load Overlay
+CATUI_LocalLoadEnabledTooltip,UI,ModSettings,,,"When joining a server, merge the local CATUI configs onto the server configs so the CATUI UI stays intact. If the server configs are missing or empty, fall back to the local files. Some changes require a game restart to fully apply."
+CATUI_UseDefaultUI,UI,ModSettings,,,Use Default UI
+CATUI_UseDefaultUIDesc,UI,ModSettings,,,"FALSE - Full UI adjustment for windows, headers, menu buttons and slots\n\nTRUE - Restores the previous look of these elements."
+CATUI_BooksIconMode,UI,ModSettings,x,,Books Icon Color
+CATUI_BooksIconModeDesc,UI,ModSettings,x,,FALSE - Readed skill books keep the vanilla icon color\n\nTRUE - Readed skill books have a green icon.
+CATUI_InventoryCellSize,UI,ModSettings,,,Inventory Slot Size
+CATUI_InventoryCellSizeDesc,UI,ModSettings,,,Select the inventory slot size. AUTO adapts the slot size to the available space.
+CATUI_InventoryCellSizeMode_AUTO,UI,ModSettings,,,AUTO
+CATUI_InventoryCellSizeMode_56,UI,ModSettings,,,56 × 56
+CATUI_InventoryCellSizeMode_67,UI,ModSettings,,,67 × 67
+CATUI_VanillaQualityColors,UI,ModSettings,,,Vanilla Quality Colors
+CATUI_VanillaQualityColorsDesc,UI,ModSettings,,,FALSE: CATUI quality colors.\n\nTRUE: original 7 Days to Die quality colors.\n\n\n\n[06C713]CHANGES TO THIS SETTING WILL NOT REQUIRE A FULL GAME RESTART.
+CATUI_QuantityTransfer,UI,ModSettings,x,,Quantity Transfer
+CATUI_QuantityTransferDesc,UI,ModSettings,,,Enable exact stack transfers between player inventory and an open container. Disabled by default\n\n[FFAD1F](Tested between 2 instances on 1 PC. Dedicated servers require testing and functionality is not guaranteed)
+
+CATUI_ToolbeltTab,UI,Menu,x,,Toolbelt
+CATUI_ToolbeltCategory,UI,Menu,x,,Toolbelt
+CATUI_ToolbeltEnableExtension,UI,Menu,x,,Enable Toolbelt Extension
+CATUI_ToolbeltEnableExtensionDesc,UI,Menu,x,,"Enable or disable the extended toolbelt. When OFF, the toolbelt uses the vanilla 10 slots and one page, and the other toolbelt settings are unavailable. Changes take effect after restarting the game.\n\n\n\n[CC0404]IF YOU WANT TO DISABLE THIS IN AN EXISTING SAVE, MOVE YOUR ITEMS FROM THE EXTENDED SLOTS TO YOUR INVENTORY FIRST."
+CATUI_ToolbeltPages,UI,Menu,x,,Pages
+CATUI_ToolbeltPagesDesc,UI,Menu,x,,Number of toolbelt pages (1–10).
+CATUI_ToolbeltSlotsPerRow,UI,Menu,x,,Slots per row
+CATUI_ToolbeltSlotsPerRowDesc,UI,Menu,x,,Number of toolbelt slots in one row (10–24). Wider layouts are intended for ultrawide resolutions. Test with your resolution before leaving items in added slots.
+CATUI_ToolbeltHidePageArrows,UI,Menu,x,,Hide Page Arrows
+CATUI_ToolbeltHidePageArrowsDesc,UI,Menu,x,,Hide both toolbelt page navigation arrows.\n\n\n\n[06C713]CHANGES TO THIS SETTING WILL NOT REQUIRE A FULL GAME RESTART.
+CATUI_ToolbeltHidePageNumbers,UI,Menu,x,,Hide Page Numbers
+CATUI_ToolbeltHidePageNumbersDesc,UI,Menu,x,,Hide the toolbelt page number label.\n\n\n\n[06C713]CHANGES TO THIS SETTING WILL NOT REQUIRE A FULL GAME RESTART.
+
+CATUI_HealthBarsTab,UI,ModSettings,x,,HEALTH BARS
+CATUI_HealthBarsGeneral,UI,ModSettings,x,,GENERAL
+CATUI_HealthBarsEntity,UI,ModSettings,x,,ENTITY
+CATUI_NormalZombieHPBar,UI,ModSettings,x,,Normal Zombie HP Bar
+CATUI_NormalZombieHPBarDesc,UI,ModSettings,x,,OFF - Default background\nON - CATUI background\nCUSTOM - Uses the selected color in CUSTOM COLORS\n\n\n\n[06C713]CHANGES TO THIS SETTING WILL NOT REQUIRE A FULL GAME RESTART.
+CATUI_FeralZombieHPBar,UI,ModSettings,x,,Feral Zombie HP Bar
+CATUI_FeralZombieHPBarDesc,UI,ModSettings,x,,OFF - Default background\nON - CATUI background\nCUSTOM - Uses the selected color in CUSTOM COLORS\n\n\n\n[06C713]CHANGES TO THIS SETTING WILL NOT REQUIRE A FULL GAME RESTART.
+CATUI_RadiatedZombieHPBar,UI,ModSettings,x,,Radiated Zombie HP Bar
+CATUI_RadiatedZombieHPBarDesc,UI,ModSettings,x,,OFF - Default background\nON - CATUI background\nCUSTOM - Uses the selected color in CUSTOM COLORS\n\n\n\n[06C713]CHANGES TO THIS SETTING WILL NOT REQUIRE A FULL GAME RESTART.
+CATUI_InfernalZombieHPBar,UI,ModSettings,x,,Infernal Zombie HP Bar
+CATUI_InfernalZombieHPBarDesc,UI,ModSettings,x,,OFF - Default background\nON - CATUI background\nCUSTOM - Uses the selected color in CUSTOM COLORS\n\n\n\n[06C713]CHANGES TO THIS SETTING WILL NOT REQUIRE A FULL GAME RESTART.
+CATUI_ChargedZombieHPBar,UI,ModSettings,x,,Charged Zombie HP Bar
+CATUI_ChargedZombieHPBarDesc,UI,ModSettings,x,,OFF - Default background\nON - CATUI background\nCUSTOM - Uses the selected color in CUSTOM COLORS\n\n\n\n[06C713]CHANGES TO THIS SETTING WILL NOT REQUIRE A FULL GAME RESTART.
+CATUI_BossZombieHPBar,UI,ModSettings,x,,Boss Zombie HP Bar
+CATUI_BossZombieHPBarDesc,UI,ModSettings,x,,OFF - Default background\nON - CATUI background\nCUSTOM - Uses the selected color in CUSTOM COLORS\n\n\n\n[06C713]CHANGES TO THIS SETTING WILL NOT REQUIRE A FULL GAME RESTART.
+CATUI_EntityBuffsDebuffs,UI,ModSettings,x,,Buffs & Debuffs
+CATUI_EntityBuffsDebuffsDesc,UI,ModSettings,,,Display target entity buffs and debuffs below the health bar.\n\n\n\n[06C713]CHANGES TO THIS SETTING WILL NOT REQUIRE A FULL GAME RESTART.
+CATUI_HealthBarsMode_OFF,UI,ModSettings,x,,OFF
+CATUI_HealthBarsMode_ON,UI,ModSettings,x,,ON
+CATUI_HealthBarsMode_CUSTOM,UI,ModSettings,x,,CUSTOM
+CATUI_HealthBarsCustomColors,UI,Menu,x,,CUSTOM COLORS
+CATUI_ZombieCustomColorDesc,UI,ModSettings,x,,Set a custom background color. It is only used when this zombie HP Bar is set to CUSTOM. The red HP fill stays unchanged.\n\n\n\n[06C713]CHANGES TO THIS SETTING WILL NOT REQUIRE A FULL GAME RESTART.
+CATUI_NormalZombieCustomColor,UI,ModSettings,x,,Normal Custom Color
+CATUI_FeralZombieCustomColor,UI,ModSettings,x,,Feral Custom Color
+CATUI_RadiatedZombieCustomColor,UI,ModSettings,x,,Radiated Custom Color
+CATUI_InfernalZombieCustomColor,UI,ModSettings,x,,Infernal Custom Color
+CATUI_ChargedZombieCustomColor,UI,ModSettings,x,,Charged Custom Color
+CATUI_BossZombieCustomColor,UI,ModSettings,x,,Boss Custom Color
+
+CATUI_DMGNumbersTab,UI,Menu,x,,DMG NUMBERS
+CATUI_DMGNumbersGenerals,UI,Menu,x,,GENERAL
+CATUI_DMGNumberColors,UI,ModSettings,x,,DMG Number Colors
+CATUI_DMGNumberColorsDesc,UI,ModSettings,,,OFF - Vanilla damage number appearance. ON - Use CATUI damage color and optional outline.\n\n\n\n[06C713]CHANGES TO THIS SETTING WILL NOT REQUIRE A FULL GAME RESTART.
+CATUI_DMGOutline,UI,ModSettings,x,,Text Outline
+CATUI_DMGOutlineDesc,UI,ModSettings,,,Optional outline for CATUI damage numbers. Disabled by default.\n\n\n\n[06C713]CHANGES TO THIS SETTING WILL NOT REQUIRE A FULL GAME RESTART.
+CATUI_DMGOutlineThickness,UI,ModSettings,x,,Outline Thickness
+CATUI_DMGOutlineThicknessDesc,UI,ModSettings,,,Outline thickness from 1 to 4. Only applies when Text Outline is ON.\n\n\n\n[06C713]CHANGES TO THIS SETTING WILL NOT REQUIRE A FULL GAME RESTART.
+CATUI_DMGTextSize,UI,ModSettings,x,,Damage Text Size
+CATUI_DMGTextSizeDesc,UI,ModSettings,,,Damage number text size in percent. 100% keeps the original game size. Applies only when DMG Number Colors is enabled.\n\n\n\n[06C713]CHANGES TO THIS SETTING WILL NOT REQUIRE A FULL GAME RESTART.
+CATUI_DMGColorsCategory,UI,Menu,x,,DMG COLORS
+CATUI_DMGNumberColor,UI,ModSettings,x,,Damage Color
+CATUI_DMGNumberColorDesc,UI,ModSettings,,,Color used for damage numbers when DMG Number Colors is ON. Default: white.\n\n\n\n[06C713]CHANGES TO THIS SETTING WILL NOT REQUIRE A FULL GAME RESTART.
+CATUI_DMGOutlineColor,UI,ModSettings,x,,Outline Color
+CATUI_DMGOutlineColorDesc,UI,ModSettings,,,Color of the outline. Default: black.\n\n\n\n[06C713]CHANGES TO THIS SETTING WILL NOT REQUIRE A FULL GAME RESTART.
+
+CATUI_UIPartsTab,UI,ModSettings,,,UI Parts
+CATUI_UIPartsCategory,UI,ModSettings,,,HUD Visibility
+CATUI_UI_LocationText,UI,ModSettings,,,Location Text
+CATUI_UI_LocationTextDesc,UI,ModSettings,,,Show or hide location text in the HUD.\n\n\n\n[06C713]CHANGES TO THIS SETTING WILL NOT REQUIRE A FULL GAME RESTART.
+CATUI_UI_ActiveChallenges,UI,ModSettings,,,Active Challenges
+CATUI_UI_ActiveChallengesDesc,UI,ModSettings,,,Show or hide active challenges in the HUD.\n\n\n\n[06C713]CHANGES TO THIS SETTING WILL NOT REQUIRE A FULL GAME RESTART.
+CATUI_UI_ActiveItemName,UI,ModSettings,,,Active Item In Hand
+CATUI_UI_ActiveItemNameDesc,UI,ModSettings,,,Show or hide active item in hand in the HUD.\n\n\n\n[06C713]CHANGES TO THIS SETTING WILL NOT REQUIRE A FULL GAME RESTART.
+CATUI_UI_GameStage,UI,ModSettings,,,Game Stage
+CATUI_UI_GameStageDesc,UI,ModSettings,,,Show or hide game stage in the HUD.\n\n\n\n[06C713]CHANGES TO THIS SETTING WILL NOT REQUIRE A FULL GAME RESTART.
+CATUI_UI_LootStage,UI,ModSettings,,,Loot Stage
+CATUI_UI_LootStageDesc,UI,ModSettings,,,Show or hide loot stage in the HUD.\n\n\n\n[06C713]CHANGES TO THIS SETTING WILL NOT REQUIRE A FULL GAME RESTART.
+CATUI_UI_Temperature,UI,ModSettings,,,Temperature
+CATUI_UI_TemperatureDesc,UI,ModSettings,,,Show or hide temperature in the HUD.\n\n\n\n[06C713]CHANGES TO THIS SETTING WILL NOT REQUIRE A FULL GAME RESTART.
+CATUI_UI_PlayerSpeed,UI,ModSettings,,,Player Speed
+CATUI_UI_PlayerSpeedDesc,UI,ModSettings,,,Show or hide player speed in the HUD.\n\n\n\n[06C713]CHANGES TO THIS SETTING WILL NOT REQUIRE A FULL GAME RESTART.
+CATUI_UI_SkillPoints,UI,ModSettings,,,Available Skill Points
+CATUI_UI_SkillPointsDesc,UI,ModSettings,,,Show or hide available skill points in the HUD.\n\n\n\n[06C713]CHANGES TO THIS SETTING WILL NOT REQUIRE A FULL GAME RESTART.
+CATUI_UI_ZombieKills,UI,ModSettings,,,Zombie Kills
+CATUI_UI_ZombieKillsDesc,UI,ModSettings,,,Show or hide zombie kills in the HUD.\n\n\n\n[06C713]CHANGES TO THIS SETTING WILL NOT REQUIRE A FULL GAME RESTART.
+CATUI_UI_TimeDay,UI,ModSettings,,,Time / Day
+CATUI_UI_TimeDayDesc,UI,ModSettings,,,Show or hide time / day in the HUD.\n\n\n\n[06C713]CHANGES TO THIS SETTING WILL NOT REQUIRE A FULL GAME RESTART.
+CATUI_UI_AirDropTimer,UI,ModSettings,,,Airdrop Timer
+CATUI_UI_AirDropTimerDesc,UI,ModSettings,,,Show or hide the airdrop countdown in the bottom-left HUD.\n\n\n\n[06C713]CHANGES TO THIS SETTING WILL NOT REQUIRE A FULL GAME RESTART.
+CATUI_UI_TraderBuying,UI,ModSettings,,,Trader Buying Bonus
+CATUI_UI_TraderBuyingDesc,UI,ModSettings,,,Show or hide the trader buying discount in the bottom-left HUD.\n\n\n\n[06C713]CHANGES TO THIS SETTING WILL NOT REQUIRE A FULL GAME RESTART.
+CATUI_UI_TraderSelling,UI,ModSettings,,,Trader Selling Bonus
+CATUI_UI_TraderSellingDesc,UI,ModSettings,,,Show or hide the trader selling bonus in the bottom-left HUD.\n\n\n\n[06C713]CHANGES TO THIS SETTING WILL NOT REQUIRE A FULL GAME RESTART.
+
+CATUI_ModSettingsGeneralTooltip,UI,ModSettings,,,CATUI general settings.
+CATUI_ModSettingsCategoryTooltip,UI,ModSettings,,,CATUI settings category.
+CATUI_NormalZombieBackgroundStyle,UI,ModSettings,,,Background Style
+CATUI_NormalZombieBackgroundStyleDesc,UI,ModSettings,,,Example selector only. Does not change the HP bar appearance yet.
+CATUI_NormalZombieBackgroundStyle_default,UI,ModSettings,,,Default
+CATUI_NormalZombieBackgroundStyle_style1,UI,ModSettings,,,Style 1
+CATUI_NormalZombieBackgroundStyle_style2,UI,ModSettings,,,Style 2
+CATUI_NormalZombieBackgroundStyle_style3,UI,ModSettings,,,Style 3

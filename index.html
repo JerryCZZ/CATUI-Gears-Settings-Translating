@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CATUI – Community Translation</title>
+<style>
+:root{
+  --bg:#101214;--panel:#181b1f;--panel2:#1f2328;--line:#2c3138;--text:#e7e7e7;--muted:#9299a1;
+  --accent:#ffad1f;--accent-ink:#1a1204;--ok:#43cf7c;--bad:#ff5252;--radius:10px;
+  font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans","Noto Sans CJK SC","Noto Sans CJK JP","Noto Sans CJK KR",sans-serif;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-size:15px;line-height:1.45}
+a{color:var(--accent)}
+header{position:sticky;top:0;z-index:5;background:rgba(16,18,20,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.wrap{max-width:1280px;margin:0 auto;padding:0 20px}
+.top{display:flex;align-items:center;gap:16px;padding:14px 0 10px;flex-wrap:wrap}
+.brand{font-weight:700;font-size:18px;letter-spacing:.3px;margin-right:auto}
+.brand span{color:var(--accent)}
+.links{display:flex;gap:14px;font-size:13px}
+.controls{display:flex;gap:10px;align-items:center;flex-wrap:wrap;padding-bottom:12px}
+.tabs{display:flex;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:3px}
+.tabs button{background:none;border:0;color:var(--muted);padding:6px 14px;border-radius:6px;cursor:pointer;font:inherit;font-weight:600}
+.tabs button.on{background:var(--accent);color:var(--accent-ink)}
+select,input[type=text],input[type=search]{background:var(--panel);border:1px solid var(--line);color:var(--text);border-radius:8px;padding:7px 10px;font:inherit}
+input[type=search]{flex:1;min-width:180px}
+.progress{display:flex;align-items:center;gap:10px;padding-bottom:12px;font-size:13px;color:var(--muted)}
+.bar{flex:1;height:6px;background:var(--panel2);border-radius:3px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--ok);transition:width .25s}
+main{padding:18px 0 110px}
+.notice{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:14px 16px;margin-bottom:14px;color:var(--muted);font-size:14px}
+.notice b{color:var(--text)}
+.list{display:flex;flex-direction:column;gap:10px}
+.card{background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--line);border-radius:var(--radius);padding:14px;display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.card.done{border-left-color:var(--ok)}
+.card.edited{border-left-color:var(--accent)}
+.card.warned{border-left-color:var(--bad)}
+.col{min-width:0;display:flex;flex-direction:column;gap:6px}
+.meta{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.key{font:12px ui-monospace,SFMono-Regular,Consolas,monospace;color:var(--muted);word-break:break-all}
+.chip{font-size:11px;padding:1px 7px;border-radius:10px;background:var(--panel2);color:var(--muted);border:1px solid var(--line)}
+.label{font-size:11px;text-transform:uppercase;letter-spacing:.6px;color:var(--muted);display:flex;align-items:center;gap:8px}
+.label .actions{margin-left:auto;display:flex;gap:6px;text-transform:none;letter-spacing:0}
+.raw{white-space:pre-wrap;word-break:break-word;font:13px/1.5 ui-monospace,SFMono-Regular,Consolas,monospace;background:var(--panel2);border-radius:8px;padding:8px 10px;user-select:text}
+.preview{font-size:13px;background:#0a0b0c;border:1px solid #23272c;border-radius:6px;padding:6px 10px;color:#fff;word-break:break-word;min-height:30px}
+.preview .ph{color:#666;font-style:italic}
+textarea{width:100%;min-height:62px;resize:vertical;field-sizing:content;background:var(--panel2);color:var(--text);border:1px solid var(--line);border-radius:8px;padding:8px 10px;font:14px/1.5 inherit;font-family:inherit}
+textarea:focus,select:focus,input:focus{outline:2px solid var(--accent);outline-offset:-1px;border-color:transparent}
+.warn{font-size:12px;color:var(--bad);display:flex;flex-direction:column;gap:2px}
+.warn:empty{display:none}
+.mini{background:none;border:1px solid var(--line);color:var(--muted);border-radius:6px;padding:2px 8px;font-size:12px;cursor:pointer}
+.mini:hover{color:var(--text);border-color:var(--muted)}
+.empty{text-align:center;color:var(--muted);padding:40px}
+footer{position:fixed;left:0;right:0;bottom:0;background:rgba(16,18,20,.96);border-top:1px solid var(--line);z-index:5}
+footer .wrap{display:flex;align-items:center;gap:10px;padding:12px 20px;flex-wrap:wrap}
+#editedInfo{margin-right:auto;color:var(--muted);font-size:14px}
+#editedInfo b{color:var(--accent)}
+.btn{background:var(--panel2);border:1px solid var(--line);color:var(--text);border-radius:8px;padding:8px 14px;font:inherit;font-weight:600;cursor:pointer}
+.btn:hover{border-color:var(--muted)}
+.btn.primary{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+dialog{background:var(--panel);color:var(--text);border:1px solid var(--line);border-radius:12px;padding:0;width:min(620px,92vw)}
+dialog::backdrop{background:rgba(0,0,0,.6)}
+.dlg{padding:20px 22px;display:flex;flex-direction:column;gap:12px}
+.dlg h2{margin:0;font-size:18px}
+.dlg p{margin:0;color:var(--muted);font-size:14px}
+.dlg ol{margin:0;padding-left:20px;color:var(--muted);font-size:14px}
+.dlg textarea{min-height:160px;font:12px ui-monospace,Consolas,monospace}
+.dlg .row{display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap}
+.status{font-size:13px;color:var(--ok);min-height:18px}
+@media (max-width:820px){.card{grid-template-columns:1fr}.wrap{padding:0 12px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="top">
+      <div class="brand">CATUI <span>Community Translation</span></div>
+      <div class="links">
+        <a id="pendingLink" href="#" target="_blank" rel="noopener">Pending submissions</a>
+        <a id="repoLink" href="#" target="_blank" rel="noopener">Repository</a>
+        <a href="#" id="importBtn">Import</a>
+      </div>
+    </div>
+    <div class="controls">
+      <div class="tabs" id="fileTabs"></div>
+      <select id="langSelect" aria-label="Language"></select>
+      <select id="filterSelect" aria-label="Filter">
+        <option value="all">All strings</option>
+        <option value="todo">Untranslated</option>
+        <option value="edited">Edited by me</option>
+        <option value="warn">With warnings</option>
+      </select>
+      <input type="search" id="search" placeholder="Search key, English or translation…">
+      <input type="text" id="translator" placeholder="Your name (for credits)" maxlength="40">
+    </div>
+    <div class="progress">
+      <span id="progressText">Loading…</span>
+      <div class="bar"><i id="progressBar"></i></div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="notice" id="notice">
+    <b>How it works:</b> pick a mod and a language, translate the strings and press <b>Submit translation</b>.
+    Your work is saved in this browser automatically. Keep color tags like <code>[FFAD1F]</code>…<code>[-]</code>,
+    placeholders like <code>{0}</code> or <code>{poi.name}</code> and line breaks as they are.
+    Empty strings fall back to English in game. Submitting needs a free GitHub account.
+  </div>
+  <div class="list" id="list"></div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div id="editedInfo"></div>
+    <button class="btn" id="discardBtn">Discard my edits</button>
+    <button class="btn" id="downloadBtn">Download JSON</button>
+    <button class="btn primary" id="submitBtn">Submit translation</button>
+  </div>
+</footer>
+
+<dialog id="submitDlg"><div class="dlg" id="submitBody"></div></dialog>
+
+<dialog id="importDlg">
+  <div class="dlg">
+    <h2>Import translation</h2>
+    <p>Paste a downloaded JSON or the whole text of a submission issue. The strings are loaded as your edits, so you can review them next to the English original.</p>
+    <textarea id="importText" placeholder='{"file":"MainMod","lang":"german","entries":{…}}'></textarea>
+    <div class="status" id="importStatus"></div>
+    <div class="row">
+      <button class="btn" data-close>Cancel</button>
+      <button class="btn primary" id="importApply">Import</button>
+    </div>
+  </div>
+</dialog>
+
+<script>
+const LS = 'catui-l10n:';
+const PH = /\{\{[^{}]*\}\}|\{[^{}]+\}/g;
+const COLOR = /\[[0-9A-Fa-f]{6}\]|\[-\]/g;
+const state = { config: null, repo: null, branch: 'main', models: {}, fileId: null, lang: null, drafts: {}, filter: 'all', search: '' };
+const $ = s => document.querySelector(s);
+
+function el(tag, cls, text) {
+  const e = document.createElement(tag);
+  if (cls) e.className = cls;
+  if (text != null) e.textContent = text;
+  return e;
+}
+function load(k, d) { try { const v = localStorage.getItem(LS + k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } }
+function save(k, v) { try { localStorage.setItem(LS + k, JSON.stringify(v)); } catch (e) {} }
+function esc(s) { return s.replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c])); }
+const toDisplay = s => (s || '').replace(/\\n/g, '\n');
+const toCsv = s => (s || '').replace(/\r\n|\r|\n/g, '\\n');
+
+function parseCsv(text) {
+  if (text.charCodeAt(0) === 0xFEFF) text = text.slice(1);
+  const out = [];
+  const n = text.length;
+  let i = 0;
+  while (i < n) {
+    if (text[i] === '#') {
+      while (i < n && text[i] !== '\n' && text[i] !== '\r') i++;
+      out.push({ comment: true, fields: [] });
+    } else {
+      const fields = [];
+      let f = '', q = false, start = true;
+      while (i < n) {
+        const c = text[i];
+        if (q) {
+          if (c === '"') { if (text[i + 1] === '"') { f += '"'; i += 2; } else { q = false; i++; } }
+          else { f += c; i++; }
+          continue;
+        }
+        if (c === '"' && start) { q = true; start = false; i++; continue; }
+        if (c === ',') { fields.push(f); f = ''; start = true; i++; continue; }
+        if (c === '\n' || c === '\r') break;
+        f += c; start = false; i++;
+      }
+      fields.push(f);
+      out.push({ comment: false, fields });
+    }
+    if (text[i] === '\r' && text[i + 1] === '\n') i += 2;
+    else if (text[i] === '\n' || text[i] === '\r') i++;
+  }
+  return out;
+}
+
+function buildModel(text) {
+  const recs = parseCsv(text);
+  const blank = r => !r.comment && r.fields.length === 1 && r.fields[0] === '';
+  const header = recs.find(r => !r.comment && !blank(r));
+  if (!header) throw new Error('The file has no header row.');
+  const cols = header.fields.map(h => h.trim().toLowerCase());
+  const idx = name => cols.indexOf(name.toLowerCase());
+  const iKey = idx('key'), iSrc = idx(state.config.sourceColumn), iType = idx('type'), iNo = idx('notranslate');
+  if (iKey < 0 || iSrc < 0) throw new Error('The file needs Key and ' + state.config.sourceColumn + ' columns.');
+  const rows = [];
+  const seen = new Set();
+  for (const r of recs) {
+    if (r === header || r.comment || blank(r)) continue;
+    const key = (r.fields[iKey] || '').trim();
+    if (!key || seen.has(key)) continue;
+    if (iNo >= 0 && (r.fields[iNo] || '').trim()) continue;
+    seen.add(key);
+    const tr = {};
+    for (const l of state.config.languages) { const li = idx(l.code); tr[l.code] = li >= 0 ? (r.fields[li] || '') : ''; }
+    rows.push({ key, type: iType >= 0 ? (r.fields[iType] || '').trim() : '', src: r.fields[iSrc] || '', tr });
+  }
+  return { rows, byKey: new Map(rows.map(r => [r.key, r])) };
+}
+
+function detectRepo(cfg) {
+  if (cfg.repository && /^[\w.-]+\/[\w.-]+$/.test(cfg.repository)) return cfg.repository;
+  const m = location.hostname.match(/^([\w-]+)\.github\.io$/i);
+  if (!m) return null;
+  const seg = location.pathname.split('/').filter(Boolean)[0];
+  return seg && !seg.includes('.') ? `${m[1]}/${seg}` : `${m[1]}/${location.hostname}`;
+}
+
+async function fetchText(p) {
+  const urls = [];
+  if (state.repo) urls.push(`https://raw.githubusercontent.com/${state.repo}/${state.branch}/${p}?t=${Date.now()}`);
+  urls.push(`${p}?t=${Date.now()}`);
+  for (const u of urls) {
+    try { const r = await fetch(u); if (r.ok) return await r.text(); } catch (e) {}
+  }
+  throw new Error('Could not load ' + p);
+}
+
+function preview(text) {
+  const parts = text.split(/(\[[0-9A-Fa-f]{6}\]|\[-\])/);
+  let html = '', depth = 0;
+  for (const p of parts) {
+    if (/^\[[0-9A-Fa-f]{6}\]$/.test(p)) { html += `<span style="color:#${p.slice(1, 7)}">`; depth++; }
+    else if (p === '[-]') { if (depth) { html += '</span>'; depth--; } }
+    else html += esc(p).replace(/\n/g, '<br>');
+  }
+  return html + '</span>'.repeat(depth);
+}
+
+function multisetDiff(a, b) {
+  const m = new Map();
+  a.forEach(x => m.set(x, (m.get(x) || 0) + 1));
+  b.forEach(x => m.set(x, (m.get(x) || 0) - 1));
+  const miss = [], extra = [];
+  for (const [k, v] of m) { if (v > 0) miss.push(k); if (v < 0) extra.push(k); }
+  return { miss, extra };
+}
+
+function warnings(src, val) {
+  if (!val.trim()) return [];
+  const w = [];
+  const p = multisetDiff(src.match(PH) || [], val.match(PH) || []);
+  if (p.miss.length) w.push('Missing placeholder: ' + p.miss.join(' '));
+  if (p.extra.length) w.push('Unknown placeholder: ' + p.extra.join(' '));
+  const c = multisetDiff(src.match(COLOR) || [], val.match(COLOR) || []);
+  if (c.miss.length || c.extra.length) w.push('Color tags differ from English' + (c.miss.length ? ' (missing ' + c.miss.join(' ') + ')' : '') + (c.extra.length ? ' (extra ' + c.extra.join(' ') + ')' : ''));
+  const ls = (src.match(/\n/g) || []).length, lv = (val.match(/\n/g) || []).length;
+  if (ls !== lv) w.push(`Line breaks: English has ${ls}, translation has ${lv}`);
+  return w;
+}
+
+const model = () => state.models[state.fileId];
+const langInfo = code => state.config.languages.find(l => l.code === code);
+const fileInfo = id => state.config.files.find(f => f.id === id);
+const draftKey = () => `draft:${state.fileId}:${state.lang}`;
+
+function value(row) {
+  const d = state.drafts[row.key];
+  return d !== undefined ? d : toDisplay(row.tr[state.lang]);
+}
+function isEdited(row) {
+  const d = state.drafts[row.key];
+  return d !== undefined && d.trim() !== '' && toCsv(d) !== row.tr[state.lang];
+}
+
+function setDraft(row, v) {
+  if (toCsv(v) === row.tr[state.lang]) delete state.drafts[row.key];
+  else state.drafts[row.key] = v;
+  clearTimeout(setDraft.t);
+  setDraft.t = setTimeout(() => save(draftKey(), state.drafts), 250);
+}
+
+function updateCard(card, row) {
+  const ta = card.querySelector('textarea');
+  const v = ta.value;
+  const src = toDisplay(row.src);
+  card.querySelector('.tpv').innerHTML = v.trim() ? preview(v) : '<span class="ph">Not translated – the game shows English.</span>';
+  const w = warnings(src, v);
+  const box = card.querySelector('.warn');
+  box.replaceChildren(...w.map(t => el('div', null, '⚠ ' + t)));
+  card.classList.toggle('warned', w.length > 0);
+  card.classList.toggle('edited', !w.length && isEdited(row));
+  card.classList.toggle('done', !w.length && !isEdited(row) && v.trim() !== '');
+}
+
+function makeCard(row) {
+  const lang = langInfo(state.lang);
+  const card = el('article', 'card');
+  card.dataset.key = row.key;
+  const left = el('div', 'col');
+  const meta = el('div', 'meta');
+  meta.append(el('span', 'key', row.key));
+  if (row.type) meta.append(el('span', 'chip', row.type));
+  const srcText = toDisplay(row.src);
+  const pv = el('div', 'preview');
+  pv.innerHTML = preview(srcText);
+  left.append(meta, el('div', 'label', 'English'), el('div', 'raw', srcText), pv);
+
+  const right = el('div', 'col');
+  const label = el('div', 'label');
+  label.append(el('span', null, lang.name));
+  const actions = el('span', 'actions');
+  const copy = el('button', 'mini', 'Copy English');
+  copy.dataset.act = 'copy';
+  const revert = el('button', 'mini', 'Revert');
+  revert.dataset.act = 'revert';
+  actions.append(copy, revert);
+  label.append(actions);
+  const ta = el('textarea');
+  ta.value = value(row);
+  ta.lang = lang.hl;
+  ta.dataset.key = row.key;
+  ta.placeholder = 'Translation…';
+  right.append(label, ta, el('div', 'label', 'In-game preview'), el('div', 'preview tpv'), el('div', 'warn'));
+  card.append(left, right);
+  updateCard(card, row);
+  return card;
+}
+
+function matches(row) {
+  const v = value(row);
+  if (state.filter === 'todo' && v.trim()) return false;
+  if (state.filter === 'edited' && !isEdited(row)) return false;
+  if (state.filter === 'warn' && !warnings(toDisplay(row.src), v).length) return false;
+  if (state.search) {
+    const q = state.search.toLowerCase();
+    if (![row.key, row.src, v].some(s => s.toLowerCase().includes(q))) return false;
+  }
+  return true;
+}
+
+function render() {
+  const list = $('#list');
+  const m = model();
+  if (!m) return;
+  const rows = m.rows.filter(matches);
+  list.replaceChildren(...rows.map(makeCard));
+  if (!rows.length) list.append(el('div', 'empty', 'Nothing here.'));
+  updateStats();
+}
+
+function updateStats() {
+  const m = model();
+  if (!m) return;
+  const total = m.rows.length;
+  const done = m.rows.filter(r => value(r).trim()).length;
+  const edited = m.rows.filter(isEdited).length;
+  $('#progressText').textContent = `${langInfo(state.lang).name}: ${done} / ${total} translated (${Math.round(done / total * 100) || 0} %)`;
+  $('#progressBar').style.width = (done / total * 100) + '%';
+  $('#editedInfo').innerHTML = edited ? `<b>${edited}</b> edited string${edited > 1 ? 's' : ''} ready to submit` : 'No edits yet';
+  $('#submitBtn').disabled = !edited;
+  $('#downloadBtn').disabled = !edited;
+}
+
+async function selectFile(id) {
+  state.fileId = id;
+  save('file', id);
+  document.querySelectorAll('#fileTabs button').forEach(b => b.classList.toggle('on', b.dataset.id === id));
+  if (!state.models[id]) {
+    $('#list').replaceChildren(el('div', 'empty', 'Loading…'));
+    try { state.models[id] = buildModel(await fetchText(fileInfo(id).path)); }
+    catch (e) { $('#list').replaceChildren(el('div', 'empty', e.message)); return; }
+  }
+  selectLang(state.lang);
+}
+
+function selectLang(code) {
+  state.lang = code;
+  save('lang', code);
+  $('#langSelect').value = code;
+  state.drafts = load(draftKey(), {});
+  render();
+}
+
+function guessLang() {
+  const n = (navigator.language || '').toLowerCase();
+  if (n.startsWith('zh')) return /tw|hk|mo|hant/.test(n) ? 'tchinese' : 'schinese';
+  if (n.startsWith('es')) return n === 'es' || n === 'es-es' ? 'spanish' : 'latam';
+  const p = n.split('-')[0];
+  const m = state.config.languages.find(l => l.hl.toLowerCase().split('-')[0] === p);
+  return m ? m.code : state.config.languages[0].code;
+}
+
+function collect() {
+  const entries = {};
+  for (const r of model().rows) if (isEdited(r)) entries[r.key] = toCsv(state.drafts[r.key]);
+  const translator = $('#translator').value.trim().slice(0, 40);
+  return { format: 1, file: state.fileId, lang: state.lang, translator, entries };
+}
+
+function issueBody(payload) {
+  const f = fileInfo(payload.file), l = langInfo(payload.lang);
+  return [
+    '### Translation submission', '',
+    `**Mod:** ${f.label} (\`${f.id}\`)`,
+    `**Language:** ${l.name} (\`${l.code}\`)`,
+    `**Translator:** ${payload.translator || '—'}`,
+    `**Strings:** ${Object.keys(payload.entries).length}`, '',
+    'Reviewers can paste this whole issue into **Import** on the translation page to see it next to the English text.', '',
+    '```json', JSON.stringify(payload, null, 2), '```'
+  ].join('\n');
+}
+
+async function copyText(t) {
+  try { await navigator.clipboard.writeText(t); return true; }
+  catch (e) {
+    const ta = el('textarea');
+    ta.value = t;
+    document.body.append(ta);
+    ta.select();
+    const ok = document.execCommand('copy');
+    ta.remove();
+    return ok;
+  }
+}
+
+function download(payload) {
+  const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
+  const a = el('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = `${payload.file}_${payload.lang}.json`;
+  a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+}
+
+function openSubmit() {
+  const payload = collect();
+  const count = Object.keys(payload.entries).length;
+  if (!count) return;
+  const body = issueBody(payload);
+  const box = $('#submitBody');
+  box.replaceChildren();
+  const title = `[Translation] ${langInfo(payload.lang).name} – ${fileInfo(payload.file).label} (${count})`;
+  box.append(el('h2', null, `Submit ${count} string${count > 1 ? 's' : ''}`));
+  const warned = model().rows.filter(r => isEdited(r) && warnings(toDisplay(r.src), state.drafts[r.key]).length).length;
+  if (warned) box.append(el('p', null, `⚠ ${warned} of them have warnings (placeholders, color tags or line breaks). Please double-check before submitting.`));
+  const row = el('div', 'row');
+  const status = el('div', 'status');
+  const close = el('button', 'btn', 'Close');
+  close.onclick = () => $('#submitDlg').close();
+  if (!state.repo) {
+    box.append(el('p', null, 'The repository is not configured, so the issue cannot be opened automatically. Download the JSON and send it to the mod author.'));
+    const dl = el('button', 'btn primary', 'Download JSON');
+    dl.onclick = () => download(payload);
+    row.append(close, dl);
+    box.append(status, row);
+    $('#submitDlg').showModal();
+    return;
+  }
+  const base = `https://github.com/${state.repo}/issues/new?`;
+  const full = base + new URLSearchParams({ title, body, labels: 'translation' });
+  const ol = el('ol');
+  const go = el('button', 'btn primary');
+  if (full.length <= 7800) {
+    ol.append(el('li', null, 'A new GitHub issue opens with your translation already filled in.'), el('li', null, 'Press “Create” (sign in to GitHub if asked).'), el('li', null, 'The mod author reviews it and it gets added to the mod automatically.'));
+    go.textContent = 'Open GitHub issue';
+    go.onclick = () => { window.open(full, '_blank', 'noopener'); status.textContent = 'Opened in a new tab. Your edits stay saved here.'; };
+  } else {
+    const short = base + new URLSearchParams({ title, body: 'Paste your translation here (it is in your clipboard – press Ctrl+V), replacing this line.', labels: 'translation' });
+    ol.append(el('li', null, 'Your translation is too long for a link, so it will be copied to your clipboard.'), el('li', null, 'A new GitHub issue opens – select its text and paste (Ctrl+V).'), el('li', null, 'Press “Create” (sign in to GitHub if asked).'));
+    go.textContent = 'Copy & open GitHub issue';
+    go.onclick = async () => {
+      const ok = await copyText(body);
+      status.textContent = ok ? 'Copied. Paste it into the issue that just opened.' : 'Copying failed – use Download JSON and attach the file to the issue instead.';
+      window.open(short, '_blank', 'noopener');
+    };
+  }
+  const dl = el('button', 'btn', 'Download JSON');
+  dl.onclick = () => download(payload);
+  box.append(ol, status);
+  row.append(close, dl, go);
+  box.append(row);
+  $('#submitDlg').showModal();
+}
+
+async function applyImport() {
+  const st = $('#importStatus');
+  const txt = $('#importText').value;
+  let data;
+  try {
+    const m = txt.match(/```json[^\n]*\n([\s\S]*?)\n\s*```/);
+    data = JSON.parse(m ? m[1] : txt);
+  } catch (e) { st.style.color = 'var(--bad)'; st.textContent = 'Could not read JSON.'; return; }
+  if (!data || !fileInfo(data.file) || !langInfo(data.lang) || typeof data.entries !== 'object') {
+    st.style.color = 'var(--bad)'; st.textContent = 'Unknown mod or language in the data.'; return;
+  }
+  state.lang = data.lang;
+  await selectFile(data.file);
+  let n = 0;
+  for (const [k, v] of Object.entries(data.entries)) {
+    const row = model().byKey.get(k);
+    if (row && typeof v === 'string') { setDraft(row, toDisplay(v)); n++; }
+  }
+  save(draftKey(), state.drafts);
+  if (data.translator && !$('#translator').value) $('#translator').value = String(data.translator).slice(0, 40);
+  state.filter = 'edited';
+  $('#filterSelect').value = 'edited';
+  render();
+  $('#importDlg').close();
+  $('#importText').value = '';
+  st.textContent = '';
+  if (n) window.scrollTo({ top: 0 });
+}
+
+function bind() {
+  $('#langSelect').onchange = e => selectLang(e.target.value);
+  $('#filterSelect').onchange = e => { state.filter = e.target.value; render(); };
+  let t;
+  $('#search').oninput = e => { clearTimeout(t); t = setTimeout(() => { state.search = e.target.value.trim(); render(); }, 150); };
+  $('#translator').value = load('translator', '');
+  $('#translator').oninput = e => save('translator', e.target.value);
+  $('#list').addEventListener('input', e => {
+    if (e.target.tagName !== 'TEXTAREA') return;
+    const row = model().byKey.get(e.target.dataset.key);
+    setDraft(row, e.target.value);
+    updateCard(e.target.closest('.card'), row);
+    updateStats();
+  });
+  $('#list').addEventListener('keydown', e => {
+    if (e.target.tagName === 'TEXTAREA' && e.key === 'Enter' && (e.ctrlKey || e.metaKey)) {
+      e.preventDefault();
+      const all = [...document.querySelectorAll('#list textarea')];
+      const next = all[all.indexOf(e.target) + 1];
+      if (next) { next.focus(); next.scrollIntoView({ block: 'center', behavior: 'smooth' }); }
+    }
+  });
+  $('#list').addEventListener('click', e => {
+    const act = e.target.dataset.act;
+    if (!act) return;
+    const card = e.target.closest('.card');
+    const row = model().byKey.get(card.dataset.key);
+    const ta = card.querySelector('textarea');
+    if (act === 'copy') ta.value = toDisplay(row.src);
+    if (act === 'revert') ta.value = toDisplay(row.tr[state.lang]);
+    setDraft(row, ta.value);
+    updateCard(card, row);
+    updateStats();
+    ta.focus();
+  });
+  $('#discardBtn').onclick = () => {
+    const n = model().rows.filter(isEdited).length;
+    if (!n || !confirm(`Discard ${n} edited string(s) for ${langInfo(state.lang).name}? This cannot be undone.`)) return;
+    state.drafts = {};
+    save(draftKey(), state.drafts);
+    render();
+  };
+  $('#downloadBtn').onclick = () => download(collect());
+  $('#submitBtn').onclick = openSubmit;
+  $('#importBtn').onclick = e => { e.preventDefault(); $('#importDlg').showModal(); };
+  $('#importApply').onclick = applyImport;
+  document.querySelectorAll('[data-close]').forEach(b => b.onclick = () => b.closest('dialog').close());
+}
+
+async function init() {
+  try {
+    const r = await fetch('translation-config.json?t=' + Date.now());
+    state.config = await r.json();
+  } catch (e) {
+    $('#list').replaceChildren(el('div', 'empty', 'translation-config.json could not be loaded.'));
+    return;
+  }
+  state.repo = detectRepo(state.config);
+  state.branch = state.config.branch || 'main';
+  if (state.repo) {
+    $('#repoLink').href = `https://github.com/${state.repo}`;
+    $('#pendingLink').href = `https://github.com/${state.repo}/issues?q=${encodeURIComponent('is:issue is:open "[Translation]" in:title')}`;
+  } else {
+    $('#repoLink').hidden = true;
+    $('#pendingLink').hidden = true;
+  }
+  const tabs = $('#fileTabs');
+  for (const f of state.config.files) {
+    const b = el('button', null, f.label);
+    b.dataset.id = f.id;
+    b.onclick = () => selectFile(f.id);
+    tabs.append(b);
+  }
+  const sel = $('#langSelect');
+  for (const l of state.config.languages) {
+    const o = el('option', null, l.name);
+    o.value = l.code;
+    sel.append(o);
+  }
+  bind();
+  const savedLang = load('lang', null);
+  state.lang = langInfo(savedLang) ? savedLang : guessLang();
+  const savedFile = load('file', null);
+  await selectFile(fileInfo(savedFile) ? savedFile : state.config.files[0].id);
+}
+
+init();
+</script>
+</body>
+</html>
