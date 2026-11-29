@@ -29,7 +29,7 @@ input[type=search]{flex:1;min-width:180px}
 .progress{display:flex;align-items:center;gap:10px;padding-bottom:12px;font-size:13px;color:var(--muted)}
 .bar{flex:1;height:6px;background:var(--panel2);border-radius:3px;overflow:hidden}
 .bar i{display:block;height:100%;width:0;background:var(--ok);transition:width .25s}
-main{padding:18px 0 110px}
+main.wrap{padding-top:18px;padding-bottom:140px}
 .notice{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:14px 16px;margin-bottom:14px;color:var(--muted);font-size:14px}
 .notice b{color:var(--text)}
 .list{display:flex;flex-direction:column;gap:10px}
@@ -518,6 +518,9 @@ async function applyImport() {
 }
 
 function bind() {
+  const fitFooter = () => { $('main').style.paddingBottom = ($('footer').offsetHeight + 24) + 'px'; };
+  if (window.ResizeObserver) new ResizeObserver(fitFooter).observe($('footer'));
+  fitFooter();
   $('#langSelect').onchange = e => selectLang(e.target.value);
   $('#filterSelect').onchange = e => { state.filter = e.target.value; render(); };
   let t;
