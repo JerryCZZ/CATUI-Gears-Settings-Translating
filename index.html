@@ -467,12 +467,12 @@ function openSubmit() {
   const ol = el('ol');
   const go = el('button', 'btn primary');
   if (full.length <= 7800) {
-    ol.append(el('li', null, 'A new GitHub issue opens with your translation already filled in.'), el('li', null, 'Press “Create” (sign in to GitHub if asked).'), el('li', null, 'The mod author reviews it and it gets added to the mod automatically.'));
+    ol.append(el('li', null, 'Click “Open GitHub issue” below – a new tab opens with your translation already filled in.'), el('li', null, 'On the GitHub page, click its green “Create” button to send it (sign in to GitHub if asked).'), el('li', null, 'The mod author reviews it and it gets added to the mod automatically.'));
     go.textContent = 'Open GitHub issue';
     go.onclick = () => { window.open(full, '_blank', 'noopener'); status.textContent = 'Opened in a new tab. Your edits stay saved here.'; };
   } else {
     const short = base + new URLSearchParams({ title, body: 'Paste your translation here (it is in your clipboard – press Ctrl+V), replacing this line.', labels: 'translation' });
-    ol.append(el('li', null, 'Your translation is too long for a link, so it will be copied to your clipboard.'), el('li', null, 'A new GitHub issue opens – select its text and paste (Ctrl+V).'), el('li', null, 'Press “Create” (sign in to GitHub if asked).'));
+    ol.append(el('li', null, 'Click “Copy & open GitHub issue” below – your translation is too long for a link, so it is copied to your clipboard and a new tab opens.'), el('li', null, 'On the GitHub page, select the text in the description box and paste (Ctrl+V).'), el('li', null, 'Click GitHub’s green “Create” button to send it (sign in to GitHub if asked).'));
     go.textContent = 'Copy & open GitHub issue';
     go.onclick = async () => {
       const ok = await copyText(body);
