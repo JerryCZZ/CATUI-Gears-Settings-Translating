@@ -1,47 +1,4 @@
 Key,File,Type,UsedInMainMenu,NoTranslate,english
-ObjectiveStayWithin_keyword,Quest,Keywords,,,Stay Within
-ObjectiveClearAreas_keyword,Quest,Keywords,,,Clear Areas:
-ObjectiveTalkToTrader_keyword,Quest,Keywords,,,Talk to Trader
-# From AGF Text Highlighting
-# 43CF7C = 绿色
-# FF5252 = 红色
-# FFAD1F = 屎黄色
-# DECEA3 = 任务色
-inactiveBlockPrompt,,Block prompt,,,[FF5252](Inactive)[-] {0}
-itemTooltipFocusedOne,UI,Use Prompt,,,[43CF7C]{0}[-] Collect: [FFAD1F]{1}[-]
-itemTooltipFocusedSeveral,UI,Use Prompt,,,[43CF7C]{0}[-] Collect: {2} of {1}
-lootEntity,UI,Use Prompt,,,[43CF7C]{0}[-] Search {1} [43CF7C](Untouched)
-lootItem,,Pick up prompt,,,Press [43CF7C]{0}[-] to pick up [FFAD1F]{1}[-]
-lootTooltipEmpty,UI,Use Prompt,,,{1} [FFAD1F](Empty)
-lootTooltipNew,UI,Use Prompt,,,[43CF7C]{0}[-] Search {1} [43CF7C](Untouched)
-lootTooltipTouched,UI,Use Prompt,,,[43CF7C]{0}[-] Search {1} 
-npcTooltipTalk,UI,Tooltip,,,Press [43CF7C]{0}[-] to talk to [FFAD1F]{1}[-]
-pickupCrops,UI,HUD,,,Press [43CF7C]{{0}}[-] to pick up: [FFAD1F]{0}[43CF7C]{1}
-pickupPrompt,UI,HUD,,,Press [43CF7C]{{0}}[-] to pick up: [FFAD1F]{0}[-]
-questBlockActivate,UI,Use Prompt,,,Press [43CF7C]{{0}}[-] to Activate: [FFAD1F]{1}[-]
-questRallyActivate,UI,Use Prompt,,,Press {{0}} to Start Quest: [FFAD1F]{1}[-]
-tooltipInteract,UI,Use Prompt,,,Hold [43CF7C]{0}[-] to interact with [FFAD1F]{1}[-]
-tooltipJammed,UI,Menu,,,[43CF7C]{0}[-] Use {1} [FF5252](Jammed)
-tooltipLocked,UI,Menu,,,[43CF7C]{0}[-] Use {1} [FF5252](Locked)
-tooltipUnlocked,UI,Menu,,,[43CF7C]{0}[-] Use {1} [43CF7C](Unlocked)
-turretPickUp,UI,HUD,,,[FFAD1F]Pick up Turret
-useBlock,UI,Menu,,,[43CF7C]{0}[-] Use [FFAD1F]{1}[-]
-useCampfire,UI,HUD,,,Press [43CF7C]{0}[-] to use
-useForge,UI,HUD,,,Press [43CF7C]{0}[-] to use
-useSecureDoor,UI,HUD,,,Press [43CF7C]{0}[-] to open
-useSwitchLightOff,UI,Menu,,,[43CF7C]{0}[-] Switch light [FFAD1F]OFF[-]
-useSwitchLightOn,UI,Menu,,,[43CF7C]{0}[-] Switch light [FFAD1F]ON[-]
-useWorkstation,UI,HUD,,,Press [43CF7C]{0}[-] to use
-vendingMachineActivate,UI,Use Prompt,,,[43CF7C]{0}[-] to interact with [FFAD1F]{1}[-]
-
-quest_buried_supplies_response,Quest,Quest Info,,,Buried Supplies ([DECEA3]{treasure.distance} {treasure.direction}[-])
-quest_clear_response,Quest,Quest Info,,,Clear Zombies ([DECEA3]{poi.distance} {poi.direction}[-]) [FFAD1F]{poi.name}[-]
-quest_fetch_clear_response,Quest,Quest Info,,,Fetch / Clear ([DECEA3]{poi.distance} {poi.direction}[-])  [FFAD1F]{poi.name}[-]
-quest_fetch_response,Quest,Quest Info,,,Fetch ([DECEA3]{poi.distance} {poi.direction}[-]) [FFAD1F]{poi.name}[-]
-quest_next_trader_description,Quest,Quest Info,,,Head to [DECEA3]{goto.name}[-] and open a new trade route.
-quest_next_trader_response,Quest,Quest Info,,,Opening Trade Routes ([DECEA3]{goto.distance} {goto.direction}[-])
-quest_restore_power_response,Quest,Quest Info,,,[FF5252][Night Only][-] Restore Power ([DECEA3]{poi.distance} {poi.direction}[-]) [FFAD1F]{poi.name}[-]
-quest_infestation_response,Quest,Quest Info,,,Infested Clear ([DECEA3]{poi.distance} {poi.direction}[-]) [FFAD1F]{poi.name}[-]
 
 CATUI_ModSettingsGeneral,UI,ModSettings,,,General
 CATUI_ModSettingsCategory,UI,ModSettings,,,General
@@ -150,9 +107,3 @@ CATUI_UI_TraderSellingDesc,UI,ModSettings,,,Show or hide the trader selling bonu
 
 CATUI_ModSettingsGeneralTooltip,UI,ModSettings,,,CATUI general settings.
 CATUI_ModSettingsCategoryTooltip,UI,ModSettings,,,CATUI settings category.
-CATUI_NormalZombieBackgroundStyle,UI,ModSettings,,,Background Style
-CATUI_NormalZombieBackgroundStyleDesc,UI,ModSettings,,,Example selector only. Does not change the HP bar appearance yet.
-CATUI_NormalZombieBackgroundStyle_default,UI,ModSettings,,,Default
-CATUI_NormalZombieBackgroundStyle_style1,UI,ModSettings,,,Style 1
-CATUI_NormalZombieBackgroundStyle_style2,UI,ModSettings,,,Style 2
-CATUI_NormalZombieBackgroundStyle_style3,UI,ModSettings,,,Style 3
