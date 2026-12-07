@@ -9,19 +9,25 @@ CATUI_UseDefaultUIDesc,UI,ModSettings,,,"FALSE - Full UI adjustment for windows,
 CATUI_BooksIconMode,UI,ModSettings,x,,Books Icon Color
 CATUI_BooksIconModeDesc,UI,ModSettings,x,,FALSE - Readed skill books keep the vanilla icon color\n\nTRUE - Readed skill books have a green icon.
 CATUI_InventoryCellSize,UI,ModSettings,,,Inventory Slot Size
-CATUI_InventoryCellSizeDesc,UI,ModSettings,,,Select the inventory slot size. AUTO adapts the slot size to the available space.
-CATUI_InventoryCellSizeMode_AUTO,UI,ModSettings,,,AUTO
+CATUI_InventoryCellSizeDesc,UI,ModSettings,,,"VANILLA - 8 columns (about 73 px) with a scrollbar.\n\nADAPTIVE - Shows all slots on one page. Bigger inventory switch to 10 columns (58 px) with a scrollbar.\n\nFIT - Always shows all slots on one page. Slots get smaller with bigger inventory.\n\nLARGE - Wider inventory window that shows big inventory on one page with bigger slots.\n\nWIDTHWISE - Wide inventory, shows up to 96 slots on one page and scrollbar appears only with more slots (e.g. MoreBackpackSlots addon).\n\n67 × 67 / 56 × 56 - fixed slot size with a scrollbar.\n\nWith MoreBackpackSlots addon:\nWIDTHWISE - works.\nLARGE - not used.\nVANILLA, ADAPTIVE, FIT, 67 × 67, 56 × 56 - work only with the addon option Use Vanilla Layout With Scrollbar. Otherwise the addon wide layout is used."
+CATUI_InventoryCellSizeMode_VANILLA,UI,ModSettings,,,VANILLA
+CATUI_InventoryCellSizeMode_AUTO,UI,ModSettings,,,ADAPTIVE
+CATUI_InventoryCellSizeMode_FIT,UI,ModSettings,,,FIT
 CATUI_InventoryCellSizeMode_56,UI,ModSettings,,,56 × 56
 CATUI_InventoryCellSizeMode_67,UI,ModSettings,,,67 × 67
+CATUI_InventoryCellSizeMode_LARGE,UI,ModSettings,,,LARGE
+CATUI_InventoryCellSizeMode_WIDTHWISE,UI,ModSettings,,,WIDTHWISE
+CATUI_AdaptiveMinCell,UI,ModSettings,,,Adaptive minimum slot size
+CATUI_AdaptiveMinCellDesc,UI,ModSettings,,,"Smallest slot size in pixels for the Adaptive inventory mode.\n\nAdaptive shows all slots on one page while the slots stay at least this big. Bigger inventories switch to a scrollbar with slots of 58 px or this size, whichever is bigger.\n\n[FFAD1F]Only used when Inventory Slot Size is set to Adaptive."
 CATUI_VanillaQualityColors,UI,ModSettings,,,Vanilla Quality Colors
 CATUI_VanillaQualityColorsDesc,UI,ModSettings,,,FALSE: CATUI quality colors.\n\nTRUE: original 7 Days to Die quality colors.\n\n\n\n[06C713]CHANGES TO THIS SETTING WILL NOT REQUIRE A FULL GAME RESTART.
 CATUI_QuantityTransfer,UI,ModSettings,x,,Quantity Transfer
-CATUI_QuantityTransferDesc,UI,ModSettings,,,Enable exact stack transfers between player inventory and an open container. Disabled by default\n\n[FFAD1F](Tested between 2 instances on 1 PC. Dedicated servers require testing and functionality is not guaranteed)
+CATUI_QuantityTransferDesc,UI,ModSettings,,,"Enable exact stack transfers between player inventory and an open container.\n\n[FFAD1F](Tested between 2 instances on 1 PC. Dedicated servers require testing and functionality is not guaranteed)[FFFFFF]"
 
 CATUI_ToolbeltTab,UI,Menu,x,,Toolbelt
 CATUI_ToolbeltCategory,UI,Menu,x,,Toolbelt
 CATUI_ToolbeltEnableExtension,UI,Menu,x,,Enable Toolbelt Extension
-CATUI_ToolbeltEnableExtensionDesc,UI,Menu,x,,"Enable or disable the extended toolbelt. When OFF, the toolbelt uses the vanilla 10 slots and one page, and the other toolbelt settings are unavailable. Changes take effect after restarting the game.\n\n\n\n[CC0404]IF YOU WANT TO DISABLE THIS IN AN EXISTING SAVE, MOVE YOUR ITEMS FROM THE EXTENDED SLOTS TO YOUR INVENTORY FIRST."
+CATUI_ToolbeltEnableExtensionDesc,UI,Menu,x,,"Enable or disable the extended toolbelt. When OFF, the toolbelt uses the vanilla 10 slots and one page, and the other toolbelt settings are unavailable. Changes take effect after restarting the game.\n\n\n\nIF YOU WANT TO DISABLE THIS IN AN EXISTING SAVE, MOVE YOUR ITEMS FROM THE EXTENDED SLOTS TO YOUR INVENTORY FIRST."
 CATUI_ToolbeltPages,UI,Menu,x,,Pages
 CATUI_ToolbeltPagesDesc,UI,Menu,x,,Number of toolbelt pages (1–10).
 CATUI_ToolbeltSlotsPerRow,UI,Menu,x,,Slots per row
@@ -107,3 +113,24 @@ CATUI_UI_TraderSellingDesc,UI,ModSettings,,,Show or hide the trader selling bonu
 
 CATUI_ModSettingsGeneralTooltip,UI,ModSettings,,,CATUI general settings.
 CATUI_ModSettingsCategoryTooltip,UI,ModSettings,,,CATUI settings category.
+CATUI_NormalZombieBackgroundStyle,UI,ModSettings,,,Background Style
+CATUI_NormalZombieBackgroundStyleDesc,UI,ModSettings,,,Example selector only. Does not change the HP bar appearance yet.
+CATUI_NormalZombieBackgroundStyle_default,UI,ModSettings,,,Default
+CATUI_NormalZombieBackgroundStyle_style1,UI,ModSettings,,,Style 1
+CATUI_NormalZombieBackgroundStyle_style2,UI,ModSettings,,,Style 2
+CATUI_NormalZombieBackgroundStyle_style3,UI,ModSettings,,,Style 3
+CATUI_BindingsTab,UI,ModSettings,,,BINDINGS
+CATUI_BindingsQuantityCategory,UI,ModSettings,,,QUANTITY TRANSFER
+CATUI_BindingsSmartCategory,UI,ModSettings,,,SMART SHORTCUTS
+CATUI_BindQuantityKey,UI,ModSettings,,,Open window - hold
+CATUI_BindQuantityKeyDesc,UI,ModSettings,,,"Optional key you hold for the Quantity Transfer shortcut (default ALT).\nRemove this binding to use the Press binding alone, for example only MMB or only a keyboard key.\n\nQuantity Transfer must be enabled in the General tab."
+CATUI_BindQuantityMouse,UI,ModSettings,,,Open window - press
+CATUI_BindQuantityMouseDesc,UI,ModSettings,,,"Mouse button or key that opens the Quantity Transfer window over the hovered item slot (default RMB).\nLMB or RMB alone are not allowed, they need a Hold key.\n\nRemove this binding to disable the shortcut."
+CATUI_BindPriorityQueue,UI,ModSettings,,,Priority queue
+CATUI_BindPriorityQueueDesc,UI,ModSettings,,,"Hold this key while crafting or repairing to put the item at the start of the crafting queue (default SHIFT).\n\nRemove the binding to disable the shortcut."
+CATUI_BindLockKey,UI,ModSettings,,,Lock slots - hold
+CATUI_BindLockKeyDesc,UI,ModSettings,,,"Key you hold to lock or unlock an inventory or container slot (default ALT).\nRequired, because LMB or RMB alone would block normal clicking."
+CATUI_BindLockMouse,UI,ModSettings,,,Lock slots - press
+CATUI_BindLockMouseDesc,UI,ModSettings,,,"Mouse button that locks or unlocks the clicked slot while the Hold key is held (default LMB). Only LMB and RMB work on slots.\n\nIf Quantity Transfer uses the same combination, Quantity Transfer takes priority.\nRemove this binding to disable the shortcut."
+CATUI_BindDroneInventory,UI,ModSettings,,,Open drone inventory
+CATUI_BindDroneInventoryDesc,UI,ModSettings,,,"Opens the inventory of your drone from anywhere (default ALT + B).\nKey combinations like ALT + B can be set: hold the modifier, press the key and release both.\n\nRemove the binding to disable the shortcut."
