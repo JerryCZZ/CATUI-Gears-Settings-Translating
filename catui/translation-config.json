@@ -1,0 +1,25 @@
+{
+  "repository": "",
+  "branch": "main",
+  "approvedLabel": "translation-approved",
+  "sourceColumn": "english",
+  "files": [
+    { "id": "MainMod", "label": "Main mod", "path": "localization/MainMod_Localization.csv" },
+    { "id": "MoreBackpackSlots", "label": "More Backpack Slots", "path": "localization/MoreBackpackSlots_Localization.csv" }
+  ],
+  "languages": [
+    { "code": "french", "name": "French", "hl": "fr" },
+    { "code": "german", "name": "German", "hl": "de" },
+    { "code": "spanish", "name": "Spanish – Spain", "hl": "es-ES" },
+    { "code": "latam", "name": "Spanish – Latin America", "hl": "es-419" },
+    { "code": "italian", "name": "Italian", "hl": "it" },
+    { "code": "polish", "name": "Polish", "hl": "pl" },
+    { "code": "brazilian", "name": "Portuguese – Brazil", "hl": "pt-BR" },
+    { "code": "russian", "name": "Russian", "hl": "ru" },
+    { "code": "turkish", "name": "Turkish", "hl": "tr" },
+    { "code": "schinese", "name": "Simplified Chinese", "hl": "zh-Hans" },
+    { "code": "tchinese", "name": "Traditional Chinese", "hl": "zh-Hant" },
+    { "code": "japanese", "name": "Japanese", "hl": "ja" },
+    { "code": "koreana", "name": "Korean", "hl": "ko" }
+  ]
+}

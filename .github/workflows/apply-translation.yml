@@ -14,10 +14,11 @@ concurrency:
 
 jobs:
   apply:
-    if: github.event.label.name == 'translation-approved'
+    if: github.event.label.name == 'translation-approved' || github.event.label.name == 'sourceview-translation-approved'
     runs-on: ubuntu-latest
     env:
       ISSUE_NUMBER: ${{ github.event.issue.number }}
+      ISSUE_TITLE: ${{ github.event.issue.title }}
       DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
       GH_TOKEN: ${{ github.token }}
     steps:
@@ -29,7 +30,12 @@ jobs:
         id: apply
         env:
           ISSUE_BODY: ${{ github.event.issue.body }}
-        run: node .github/scripts/apply-translation.mjs
+        run: |
+          if [[ "${{ github.event.label.name }}" == "sourceview-translation-approved" || "${{ github.event.issue.title }}" == "[SourceView]"* ]]; then
+            node .github/scripts/apply-sourceview-translation.mjs
+          else
+            node .github/scripts/apply-translation.mjs
+          fi
 
       - name: Commit and push
         if: steps.apply.outputs.changed != '0'
