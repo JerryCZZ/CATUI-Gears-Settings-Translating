@@ -77,7 +77,11 @@ function serialize(records, bom) {
     .join('');
 }
 
-const config = JSON.parse(fs.readFileSync('translation-config.json', 'utf8'));
+const configPath = fs.existsSync('catui/translation-config.json')
+  ? 'catui/translation-config.json'
+  : 'translation-config.json';
+const configPrefix = configPath.startsWith('catui/') ? 'catui/' : '';
+const config = JSON.parse(fs.readFileSync(configPath, 'utf8'));
 const body = process.env.ISSUE_BODY || '';
 const issue = process.env.ISSUE_NUMBER || '';
 
@@ -98,7 +102,10 @@ if (!file) finish(`Unknown mod \`${safe(data.file)}\`.`);
 const lang = config.languages.find(l => l.code === data.lang);
 if (!lang || lang.code === config.sourceColumn) finish(`Unknown language \`${safe(data.lang)}\`.`);
 
-let text = fs.readFileSync(file.path, 'utf8');
+const resolvedFilePath = file.path.startsWith(configPrefix)
+  ? file.path
+  : `${configPrefix}${file.path.replace(/^\.?\//, '')}`;
+let text = fs.readFileSync(resolvedFilePath, 'utf8');
 const bom = text.charCodeAt(0) === 0xFEFF;
 if (bom) text = text.slice(1);
 
@@ -170,9 +177,9 @@ if (skipped.length) lines.push(`- Skipped (empty or not translatable): ${list(sk
 
 if (!changed) finish(lines.join('\n'));
 
-fs.writeFileSync(file.path, serialize(records, bom));
+fs.writeFileSync(resolvedFilePath, serialize(records, bom));
 
 finish(lines.join('\n'), changed, {
-  file_path: file.path,
+  file_path: resolvedFilePath,
   commit_message: `Translation: ${lang.name} - ${file.label} (${changed} texts)${translator ? ` by ${translator}` : ''}${issue ? ` (#${issue})` : ''}`
 });
