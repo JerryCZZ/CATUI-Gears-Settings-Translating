@@ -1,136 +1,136 @@
-Key,File,Type,UsedInMainMenu,NoTranslate,english
+Key,File,Type,UsedInMainMenu,NoTranslate,english,polish
 
-CATUI_ModSettingsGeneral,UI,ModSettings,,,General
-CATUI_ModSettingsCategory,UI,ModSettings,,,General
-CATUI_LocalLoadEnabled,UI,ModSettings,,,Local Load Overlay
-CATUI_LocalLoadEnabledTooltip,UI,ModSettings,,,"When joining a server, merge the local CATUI configs onto the server configs so the CATUI UI stays intact. If the server configs are missing or empty, fall back to the local files. Some changes require a game restart to fully apply."
-CATUI_UseDefaultUI,UI,ModSettings,,,Use Default UI
-CATUI_UseDefaultUIDesc,UI,ModSettings,,,"FALSE - Full UI adjustment for windows, headers, menu buttons and slots\n\nTRUE - Restores the previous look of these elements."
-CATUI_BooksIconMode,UI,ModSettings,x,,Books Icon Color
-CATUI_BooksIconModeDesc,UI,ModSettings,x,,FALSE - Readed skill books keep the vanilla icon color\n\nTRUE - Readed skill books have a green icon.
-CATUI_InventoryCellSize,UI,ModSettings,,,Inventory Slot Size
-CATUI_InventoryCellSizeDesc,UI,ModSettings,,,"VANILLA - 8 columns (about 73 px) with a scrollbar.\n\nADAPTIVE - Shows all slots on one page. Bigger inventory switch to 10 columns (58 px) with a scrollbar.\n\nFIT - Always shows all slots on one page. Slots get smaller with bigger inventory.\n\nLARGE - Wider inventory window that shows big inventory on one page with bigger slots.\n\nWIDTHWISE - Wide inventory, shows up to 96 slots on one page and scrollbar appears only with more slots (e.g. MoreBackpackSlots addon).\n\n67 × 67 / 56 × 56 - fixed slot size with a scrollbar.\n\nWith MoreBackpackSlots addon:\nWIDTHWISE - works.\nLARGE - not used.\nVANILLA, ADAPTIVE, FIT, 67 × 67, 56 × 56 - work only with the addon option Use Vanilla Layout With Scrollbar. Otherwise the addon wide layout is used."
-CATUI_InventoryCellSizeMode_VANILLA,UI,ModSettings,,,VANILLA
-CATUI_InventoryCellSizeMode_AUTO,UI,ModSettings,,,ADAPTIVE
-CATUI_InventoryCellSizeMode_FIT,UI,ModSettings,,,FIT
-CATUI_InventoryCellSizeMode_56,UI,ModSettings,,,56 × 56
-CATUI_InventoryCellSizeMode_67,UI,ModSettings,,,67 × 67
-CATUI_InventoryCellSizeMode_LARGE,UI,ModSettings,,,LARGE
-CATUI_InventoryCellSizeMode_WIDTHWISE,UI,ModSettings,,,WIDTHWISE
-CATUI_AdaptiveMinCell,UI,ModSettings,,,Adaptive minimum slot size
-CATUI_AdaptiveMinCellDesc,UI,ModSettings,,,"Smallest slot size in pixels for the Adaptive inventory mode.\n\nAdaptive shows all slots on one page while the slots stay at least this big. Bigger inventories switch to a scrollbar with slots of 58 px or this size, whichever is bigger.\n\n[FFAD1F]Only used when Inventory Slot Size is set to Adaptive."
-CATUI_VanillaQualityColors,UI,ModSettings,,,Vanilla Quality Colors
-CATUI_VanillaQualityColorsDesc,UI,ModSettings,,,FALSE: CATUI quality colors.\n\nTRUE: original 7 Days to Die quality colors.\n\n\n\n[06C713]CHANGES TO THIS SETTING WILL NOT REQUIRE A FULL GAME RESTART.
-CATUI_QuantityTransfer,UI,ModSettings,x,,Quantity Transfer
-CATUI_QuantityTransferDesc,UI,ModSettings,,,"Enable exact stack transfers between player inventory and an open container.\n\n[FFAD1F](Tested between 2 instances on 1 PC. Dedicated servers require testing and functionality is not guaranteed)[FFFFFF]"
+CATUI_ModSettingsGeneral,UI,ModSettings,,,General,Ogólne
+CATUI_ModSettingsCategory,UI,ModSettings,,,General,Ogólne
+CATUI_LocalLoadEnabled,UI,ModSettings,,,Local Load Overlay,Lokalna nakładka ładowania
+CATUI_LocalLoadEnabledTooltip,UI,ModSettings,,,"When joining a server, merge the local CATUI configs onto the server configs so the CATUI UI stays intact. If the server configs are missing or empty, fall back to the local files. Some changes require a game restart to fully apply.","Podczas dołączania do serwera lokalne konfiguracje CATUI są łączone z konfiguracjami serwera, dzięki czemu interfejs CATUI pozostaje niezmieniony. Jeśli konfiguracje serwera nie istnieją lub są puste, używane są lokalne pliki. Niektóre zmiany wymagają ponownego uruchomienia gry, aby zostały w pełni zastosowane."
+CATUI_UseDefaultUI,UI,ModSettings,,,Use Default UI,Użyj domyślnego interfejsu.
+CATUI_UseDefaultUIDesc,UI,ModSettings,,,"FALSE - Full UI adjustment for windows, headers, menu buttons and slots\n\nTRUE - Restores the previous look of these elements.","FALSE – Pełne dostosowanie interfejsu okien, nagłówków, przycisków menu i slotów.\n\nTRUE – Przywraca poprzedni wygląd tych elementów."
+CATUI_BooksIconMode,UI,ModSettings,x,,Books Icon Color,Kolor ikony książek
+CATUI_BooksIconModeDesc,UI,ModSettings,x,,FALSE - Readed skill books keep the vanilla icon color\n\nTRUE - Readed skill books have a green icon.,FALSE – Przeczytane książki umiejętności zachowują domyślny kolor ikony.\n\nTRUE – Przeczytane książki umiejętności mają zieloną ikonę.
+CATUI_InventoryCellSize,UI,ModSettings,,,Inventory Slot Size,Rozmiar slotów ekwipunku
+CATUI_InventoryCellSizeDesc,UI,ModSettings,,,"VANILLA - 8 columns (about 73 px) with a scrollbar.\n\nADAPTIVE - Shows all slots on one page. Bigger inventory switch to 10 columns (58 px) with a scrollbar.\n\nFIT - Always shows all slots on one page. Slots get smaller with bigger inventory.\n\nLARGE - Wider inventory window that shows big inventory on one page with bigger slots.\n\nWIDTHWISE - Wide inventory, shows up to 96 slots on one page and scrollbar appears only with more slots (e.g. MoreBackpackSlots addon).\n\n67 × 67 / 56 × 56 - fixed slot size with a scrollbar.\n\nWith MoreBackpackSlots addon:\nWIDTHWISE - works.\nLARGE - not used.\nVANILLA, ADAPTIVE, FIT, 67 × 67, 56 × 56 - work only with the addon option Use Vanilla Layout With Scrollbar. Otherwise the addon wide layout is used.","DOMYŚLNY – 8 kolumn (około 73 px) z paskiem przewijania.\n\nADAPTACYJNY – Wyświetla wszystkie sloty na jednej stronie. Przy większym ekwipunku przełącza się na 10 kolumn (58 px) z paskiem przewijania.\n\nDOPASOWANY – Zawsze wyświetla wszystkie sloty na jednej stronie. Wraz ze zwiększaniem ekwipunku sloty stają się mniejsze.\n\nDUŻY – Szersze okno ekwipunku, które pozwala wyświetlić duży ekwipunek na jednej stronie z większymi slotami.\n\nSZEROKI – Szeroki ekwipunek, wyświetla do 96 slotów na jednej stronie. Pasek przewijania pojawia się dopiero po przekroczeniu tej liczby (np. przy dodatku MoreBackpackSlots).\n\n67 × 67 / 56 × 56 – Stały rozmiar slotów z paskiem przewijania.\n\nW przypadku korzystania z dodatku MoreBackpackSlots:\nSZEROKI – Działa poprawnie.\nDUŻY – Nie jest używany.\nDOMYŚLNY, ADAPTACYJNY, DOPASOWANY, 67 × 67, 56 × 56 – Działają tylko z opcją dodatku „Użyj Domyślnego Układu z Paskiem Przewijania”. W przeciwnym razie używany jest szeroki układ ekwipunku dodatku."
+CATUI_InventoryCellSizeMode_VANILLA,UI,ModSettings,,,VANILLA,DOMYŚLNY
+CATUI_InventoryCellSizeMode_AUTO,UI,ModSettings,,,ADAPTIVE,ADAPTACYJNY
+CATUI_InventoryCellSizeMode_FIT,UI,ModSettings,,,FIT,DOPASOWANY
+CATUI_InventoryCellSizeMode_56,UI,ModSettings,,,56 × 56,56 × 56
+CATUI_InventoryCellSizeMode_67,UI,ModSettings,,,67 × 67,67 × 67
+CATUI_InventoryCellSizeMode_LARGE,UI,ModSettings,,,LARGE,DUŻY
+CATUI_InventoryCellSizeMode_WIDTHWISE,UI,ModSettings,,,WIDTHWISE,SZEROKI
+CATUI_AdaptiveMinCell,UI,ModSettings,,,Adaptive minimum slot size,Minimalny rozmiar slotu w trybie ADAPTACYJNYM
+CATUI_AdaptiveMinCellDesc,UI,ModSettings,,,"Smallest slot size in pixels for the Adaptive inventory mode.\n\nAdaptive shows all slots on one page while the slots stay at least this big. Bigger inventories switch to a scrollbar with slots of 58 px or this size, whichever is bigger.\n\n[FFAD1F]Only used when Inventory Slot Size is set to Adaptive.","Najmniejszy rozmiar slotu w pikselach dla trybu adaptacyjnego ekwipunku.\n\nTryb adaptacyjny wyświetla wszystkie sloty na jednej stronie, dopóki ich rozmiar nie spadnie poniżej tej wartości. Przy większym ekwipunku pojawia się pasek przewijania, a sloty mają rozmiar 58 px lub ustawioną tutaj wartość – w zależności od tego, która jest większa.\n\n[FFAD1F]Opcja używana tylko wtedy, gdy „Rozmiar slotów ekwipunku” jest ustawione na „ADAPTACYJNY”."
+CATUI_VanillaQualityColors,UI,ModSettings,,,Vanilla Quality Colors,Domyślne kolory jakości przedmiotów
+CATUI_VanillaQualityColorsDesc,UI,ModSettings,,,FALSE: CATUI quality colors.\n\nTRUE: original 7 Days to Die quality colors.\n\n\n\n[06C713]CHANGES TO THIS SETTING WILL NOT REQUIRE A FULL GAME RESTART.,FALSE: Kolory jakości przedmiotów z moda CATUI.\n\nTRUE: Oryginalne kolory jakości przedmiotów z gry 7 Days to Die.\n\n\n\n[06C713]ZMIANA TEGO USTAWIENIA NIE WYMAGA PONOWNEGO URUCHOMIENIA GRY.
+CATUI_QuantityTransfer,UI,ModSettings,x,,Quantity Transfer,Przenoszenie określonej ilości przedmiotów
+CATUI_QuantityTransferDesc,UI,ModSettings,,,"Enable exact stack transfers between player inventory and an open container.\n\n[FFAD1F](Tested between 2 instances on 1 PC. Dedicated servers require testing and functionality is not guaranteed)[FFFFFF]",Włącz przenoszenie dokładnie określonej liczby przedmiotów między ekwipunkiem gracza a otwartym pojemnikiem.\n\n[FFAD1F](Przetestowano między dwiema instancjami gry na jednym komputerze. Wymaga przetestowania na serwerach dedykowanych – działanie nie jest gwarantowane)[FFFFFF]
 
-CATUI_ToolbeltTab,UI,Menu,x,,Toolbelt
-CATUI_ToolbeltCategory,UI,Menu,x,,Toolbelt
-CATUI_ToolbeltEnableExtension,UI,Menu,x,,Enable Toolbelt Extension
-CATUI_ToolbeltEnableExtensionDesc,UI,Menu,x,,"Enable or disable the extended toolbelt. When OFF, the toolbelt uses the vanilla 10 slots and one page, and the other toolbelt settings are unavailable. Changes take effect after restarting the game.\n\n\n\nIF YOU WANT TO DISABLE THIS IN AN EXISTING SAVE, MOVE YOUR ITEMS FROM THE EXTENDED SLOTS TO YOUR INVENTORY FIRST."
-CATUI_ToolbeltPages,UI,Menu,x,,Pages
-CATUI_ToolbeltPagesDesc,UI,Menu,x,,Number of toolbelt pages (1–10).
-CATUI_ToolbeltSlotsPerRow,UI,Menu,x,,Slots per row
-CATUI_ToolbeltSlotsPerRowDesc,UI,Menu,x,,Number of toolbelt slots in one row (10–24). Wider layouts are intended for ultrawide resolutions. Test with your resolution before leaving items in added slots.
-CATUI_ToolbeltHidePageArrows,UI,Menu,x,,Hide Page Arrows
-CATUI_ToolbeltHidePageArrowsDesc,UI,Menu,x,,Hide both toolbelt page navigation arrows.\n\n\n\n[06C713]CHANGES TO THIS SETTING WILL NOT REQUIRE A FULL GAME RESTART.
-CATUI_ToolbeltHidePageNumbers,UI,Menu,x,,Hide Page Numbers
-CATUI_ToolbeltHidePageNumbersDesc,UI,Menu,x,,Hide the toolbelt page number label.\n\n\n\n[06C713]CHANGES TO THIS SETTING WILL NOT REQUIRE A FULL GAME RESTART.
+CATUI_ToolbeltTab,UI,Menu,x,,Toolbelt,Pasek narzędzi
+CATUI_ToolbeltCategory,UI,Menu,x,,Toolbelt,Pasek narzędzi
+CATUI_ToolbeltEnableExtension,UI,Menu,x,,Enable Toolbelt Extension,Włącz rozszerzenie paska narzędzi.
+CATUI_ToolbeltEnableExtensionDesc,UI,Menu,x,,"Enable or disable the extended toolbelt. When OFF, the toolbelt uses the vanilla 10 slots and one page, and the other toolbelt settings are unavailable. Changes take effect after restarting the game.\n\n\n\nIF YOU WANT TO DISABLE THIS IN AN EXISTING SAVE, MOVE YOUR ITEMS FROM THE EXTENDED SLOTS TO YOUR INVENTORY FIRST.","Włącza lub wyłącza rozszerzony pasek narzędzi. Po wyłączeniu pasek korzysta z domyślnych 10 slotów na jednej stronie, a pozostałe ustawienia paska narzędzi stają się niedostępne. Zmiany zostaną zastosowane po ponownym uruchomieniu gry.\n\n\n\nJEŚLI CHCESZ WYŁĄCZYĆ TĘ OPCJĘ W ISTNIEJĄCYM ZAPISIE GRY, NAJPIERW PRZENIEŚ PRZEDMIOTY Z DODATKOWYCH SLOTÓW DO EKWIPUNKU."
+CATUI_ToolbeltPages,UI,Menu,x,,Pages,Strony
+CATUI_ToolbeltPagesDesc,UI,Menu,x,,Number of toolbelt pages (1–10).,Liczba stron paska narzędzi (1–10).
+CATUI_ToolbeltSlotsPerRow,UI,Menu,x,,Slots per row,Liczba slotów w jednym rzędzie.
+CATUI_ToolbeltSlotsPerRowDesc,UI,Menu,x,,Number of toolbelt slots in one row (10–24). Wider layouts are intended for ultrawide resolutions. Test with your resolution before leaving items in added slots.,Liczba slotów paska narzędzi w jednym rzędzie (10–24). Szersze układy są przeznaczone do monitorów ultra panoramicznych. Przed pozostawieniem przedmiotów w dodatkowych slotach sprawdź działanie ustawienia w swojej rozdzielczości.
+CATUI_ToolbeltHidePageArrows,UI,Menu,x,,Hide Page Arrows,Ukryj strzałki zmiany stron.
+CATUI_ToolbeltHidePageArrowsDesc,UI,Menu,x,,Hide both toolbelt page navigation arrows.\n\n\n\n[06C713]CHANGES TO THIS SETTING WILL NOT REQUIRE A FULL GAME RESTART.,Ukrywa obie strzałki nawigacyjne służące do przełączania stron paska narzędzi.\n\n\n\n[06C713]ZMIANA TEGO USTAWIENIA NIE WYMAGA PONOWNEGO URUCHOMIENIA GRY.
+CATUI_ToolbeltHidePageNumbers,UI,Menu,x,,Hide Page Numbers,Ukryj numery stron.
+CATUI_ToolbeltHidePageNumbersDesc,UI,Menu,x,,Hide the toolbelt page number label.\n\n\n\n[06C713]CHANGES TO THIS SETTING WILL NOT REQUIRE A FULL GAME RESTART.,Ukrywa oznaczenie numeru strony paska narzędzi.\n\n\n\n[06C713]ZMIANA TEGO USTAWIENIA NIE WYMAGA PONOWNEGO URUCHOMIENIA GRY.
 
-CATUI_HealthBarsTab,UI,ModSettings,x,,HEALTH BARS
-CATUI_HealthBarsGeneral,UI,ModSettings,x,,GENERAL
-CATUI_HealthBarsEntity,UI,ModSettings,x,,ENTITY
-CATUI_NormalZombieHPBar,UI,ModSettings,x,,Normal Zombie HP Bar
-CATUI_NormalZombieHPBarDesc,UI,ModSettings,x,,OFF - Default background\nON - CATUI background\nCUSTOM - Uses the selected color in CUSTOM COLORS\n\n\n\n[06C713]CHANGES TO THIS SETTING WILL NOT REQUIRE A FULL GAME RESTART.
-CATUI_FeralZombieHPBar,UI,ModSettings,x,,Feral Zombie HP Bar
-CATUI_FeralZombieHPBarDesc,UI,ModSettings,x,,OFF - Default background\nON - CATUI background\nCUSTOM - Uses the selected color in CUSTOM COLORS\n\n\n\n[06C713]CHANGES TO THIS SETTING WILL NOT REQUIRE A FULL GAME RESTART.
-CATUI_RadiatedZombieHPBar,UI,ModSettings,x,,Radiated Zombie HP Bar
-CATUI_RadiatedZombieHPBarDesc,UI,ModSettings,x,,OFF - Default background\nON - CATUI background\nCUSTOM - Uses the selected color in CUSTOM COLORS\n\n\n\n[06C713]CHANGES TO THIS SETTING WILL NOT REQUIRE A FULL GAME RESTART.
-CATUI_InfernalZombieHPBar,UI,ModSettings,x,,Infernal Zombie HP Bar
-CATUI_InfernalZombieHPBarDesc,UI,ModSettings,x,,OFF - Default background\nON - CATUI background\nCUSTOM - Uses the selected color in CUSTOM COLORS\n\n\n\n[06C713]CHANGES TO THIS SETTING WILL NOT REQUIRE A FULL GAME RESTART.
-CATUI_ChargedZombieHPBar,UI,ModSettings,x,,Charged Zombie HP Bar
-CATUI_ChargedZombieHPBarDesc,UI,ModSettings,x,,OFF - Default background\nON - CATUI background\nCUSTOM - Uses the selected color in CUSTOM COLORS\n\n\n\n[06C713]CHANGES TO THIS SETTING WILL NOT REQUIRE A FULL GAME RESTART.
-CATUI_BossZombieHPBar,UI,ModSettings,x,,Boss Zombie HP Bar
-CATUI_BossZombieHPBarDesc,UI,ModSettings,x,,OFF - Default background\nON - CATUI background\nCUSTOM - Uses the selected color in CUSTOM COLORS\n\n\n\n[06C713]CHANGES TO THIS SETTING WILL NOT REQUIRE A FULL GAME RESTART.
-CATUI_EntityBuffsDebuffs,UI,ModSettings,x,,Buffs & Debuffs
-CATUI_EntityBuffsDebuffsDesc,UI,ModSettings,,,Display target entity buffs and debuffs below the health bar.\n\n\n\n[06C713]CHANGES TO THIS SETTING WILL NOT REQUIRE A FULL GAME RESTART.
-CATUI_HealthBarsMode_OFF,UI,ModSettings,x,,OFF
-CATUI_HealthBarsMode_ON,UI,ModSettings,x,,ON
-CATUI_HealthBarsMode_CUSTOM,UI,ModSettings,x,,CUSTOM
-CATUI_HealthBarsCustomColors,UI,Menu,x,,CUSTOM COLORS
-CATUI_ZombieCustomColorDesc,UI,ModSettings,x,,Set a custom background color. It is only used when this zombie HP Bar is set to CUSTOM. The red HP fill stays unchanged.\n\n\n\n[06C713]CHANGES TO THIS SETTING WILL NOT REQUIRE A FULL GAME RESTART.
-CATUI_NormalZombieCustomColor,UI,ModSettings,x,,Normal Custom Color
-CATUI_FeralZombieCustomColor,UI,ModSettings,x,,Feral Custom Color
-CATUI_RadiatedZombieCustomColor,UI,ModSettings,x,,Radiated Custom Color
-CATUI_InfernalZombieCustomColor,UI,ModSettings,x,,Infernal Custom Color
-CATUI_ChargedZombieCustomColor,UI,ModSettings,x,,Charged Custom Color
-CATUI_BossZombieCustomColor,UI,ModSettings,x,,Boss Custom Color
+CATUI_HealthBarsTab,UI,ModSettings,x,,HEALTH BARS,PASKI ZDROWIA
+CATUI_HealthBarsGeneral,UI,ModSettings,x,,GENERAL,OGÓLNE
+CATUI_HealthBarsEntity,UI,ModSettings,x,,ENTITY,POSTAĆ
+CATUI_NormalZombieHPBar,UI,ModSettings,x,,Normal Zombie HP Bar,Pasek zdrowia zwykłego zombie
+CATUI_NormalZombieHPBarDesc,UI,ModSettings,x,,OFF - Default background\nON - CATUI background\nCUSTOM - Uses the selected color in CUSTOM COLORS\n\n\n\n[06C713]CHANGES TO THIS SETTING WILL NOT REQUIRE A FULL GAME RESTART.,WYŁĄCZONE – Domyślne tło.\nWŁĄCZONE – Tło CATUI.\nWŁASNE – Używa wybranego koloru z sekcji WŁASNE KOLORY.\n\n\n\n[06C713]ZMIANA TEGO USTAWIENIA NIE WYMAGA PONOWNEGO URUCHOMIENIA GRY.
+CATUI_FeralZombieHPBar,UI,ModSettings,x,,Feral Zombie HP Bar,Pasek zdrowia zmutowanego zombie
+CATUI_FeralZombieHPBarDesc,UI,ModSettings,x,,OFF - Default background\nON - CATUI background\nCUSTOM - Uses the selected color in CUSTOM COLORS\n\n\n\n[06C713]CHANGES TO THIS SETTING WILL NOT REQUIRE A FULL GAME RESTART.,WYŁĄCZONE – Domyślne tło.\nWŁĄCZONE – Tło CATUI.\nWŁASNE – Używa wybranego koloru z sekcji WŁASNE KOLORY.\n\n\n\n[06C713]ZMIANA TEGO USTAWIENIA NIE WYMAGA PONOWNEGO URUCHOMIENIA GRY.
+CATUI_RadiatedZombieHPBar,UI,ModSettings,x,,Radiated Zombie HP Bar,Pasek zdrowia napromieniowanego zombie
+CATUI_RadiatedZombieHPBarDesc,UI,ModSettings,x,,OFF - Default background\nON - CATUI background\nCUSTOM - Uses the selected color in CUSTOM COLORS\n\n\n\n[06C713]CHANGES TO THIS SETTING WILL NOT REQUIRE A FULL GAME RESTART.,WYŁĄCZONE – Domyślne tło.\nWŁĄCZONE – Tło CATUI.\nWŁASNE – Używa wybranego koloru z sekcji WŁASNE KOLORY.\n\n\n\n[06C713]ZMIANA TEGO USTAWIENIA NIE WYMAGA PONOWNEGO URUCHOMIENIA GRY.
+CATUI_InfernalZombieHPBar,UI,ModSettings,x,,Infernal Zombie HP Bar,Pasek zdrowia piekielnego zombie
+CATUI_InfernalZombieHPBarDesc,UI,ModSettings,x,,OFF - Default background\nON - CATUI background\nCUSTOM - Uses the selected color in CUSTOM COLORS\n\n\n\n[06C713]CHANGES TO THIS SETTING WILL NOT REQUIRE A FULL GAME RESTART.,WYŁĄCZONE – Domyślne tło.\nWŁĄCZONE – Tło CATUI.\nWŁASNE – Używa wybranego koloru z sekcji WŁASNE KOLORY.\n\n\n\n[06C713]ZMIANA TEGO USTAWIENIA NIE WYMAGA PONOWNEGO URUCHOMIENIA GRY.
+CATUI_ChargedZombieHPBar,UI,ModSettings,x,,Charged Zombie HP Bar,Pasek zdrowia naładowanego zombie
+CATUI_ChargedZombieHPBarDesc,UI,ModSettings,x,,OFF - Default background\nON - CATUI background\nCUSTOM - Uses the selected color in CUSTOM COLORS\n\n\n\n[06C713]CHANGES TO THIS SETTING WILL NOT REQUIRE A FULL GAME RESTART.,WYŁĄCZONE – Domyślne tło.\nWŁĄCZONE – Tło CATUI.\nWŁASNE – Używa wybranego koloru z sekcji WŁASNE KOLORY.\n\n\n\n[06C713]ZMIANA TEGO USTAWIENIA NIE WYMAGA PONOWNEGO URUCHOMIENIA GRY.
+CATUI_BossZombieHPBar,UI,ModSettings,x,,Boss Zombie HP Bar,Pasek zdrowia bossa zombie
+CATUI_BossZombieHPBarDesc,UI,ModSettings,x,,OFF - Default background\nON - CATUI background\nCUSTOM - Uses the selected color in CUSTOM COLORS\n\n\n\n[06C713]CHANGES TO THIS SETTING WILL NOT REQUIRE A FULL GAME RESTART.,WYŁĄCZONE – Domyślne tło.\nWŁĄCZONE – Tło CATUI.\nWŁASNE – Używa wybranego koloru z sekcji WŁASNE KOLORY.\n\n\n\n[06C713]ZMIANA TEGO USTAWIENIA NIE WYMAGA PONOWNEGO URUCHOMIENIA GRY.
+CATUI_EntityBuffsDebuffs,UI,ModSettings,x,,Buffs & Debuffs,Wzmocnienia i osłabienia
+CATUI_EntityBuffsDebuffsDesc,UI,ModSettings,,,Display target entity buffs and debuffs below the health bar.\n\n\n\n[06C713]CHANGES TO THIS SETTING WILL NOT REQUIRE A FULL GAME RESTART.,Wyświetla wzmocnienia i osłabienia wybranej jednostki poniżej paska zdrowia.\n\n\n\n[06C713]ZMIANA TEGO USTAWIENIA NIE WYMAGA PONOWNEGO URUCHOMIENIA GRY.
+CATUI_HealthBarsMode_OFF,UI,ModSettings,x,,OFF,WYŁĄCZONE
+CATUI_HealthBarsMode_ON,UI,ModSettings,x,,ON,WŁĄCZONE
+CATUI_HealthBarsMode_CUSTOM,UI,ModSettings,x,,CUSTOM,WŁASNE
+CATUI_HealthBarsCustomColors,UI,Menu,x,,CUSTOM COLORS,WŁASNE KOLORY
+CATUI_ZombieCustomColorDesc,UI,ModSettings,x,,Set a custom background color. It is only used when this zombie HP Bar is set to CUSTOM. The red HP fill stays unchanged.\n\n\n\n[06C713]CHANGES TO THIS SETTING WILL NOT REQUIRE A FULL GAME RESTART.,"Ustaw własny kolor tła. Jest używany tylko wtedy, gdy pasek zdrowia tego zombie jest ustawiony na WŁASNY. Czerwone wypełnienie paska zdrowia pozostaje bez zmian.\n\n\n\n[06C713]ZMIANA TEGO USTAWIENIA NIE WYMAGA PONOWNEGO URUCHOMIENIA GRY."
+CATUI_NormalZombieCustomColor,UI,ModSettings,x,,Normal Custom Color,Własny kolor dla zwykłego zombie
+CATUI_FeralZombieCustomColor,UI,ModSettings,x,,Feral Custom Color,Własny kolor dla zmutowanego zombie
+CATUI_RadiatedZombieCustomColor,UI,ModSettings,x,,Radiated Custom Color,Własny kolor dla napromieniowanego zombie
+CATUI_InfernalZombieCustomColor,UI,ModSettings,x,,Infernal Custom Color,Własny kolor dla piekielnego zombie
+CATUI_ChargedZombieCustomColor,UI,ModSettings,x,,Charged Custom Color,Własny kolor dla naładowanego zombie
+CATUI_BossZombieCustomColor,UI,ModSettings,x,,Boss Custom Color,Własny kolor dla bossa zombie
 
-CATUI_DMGNumbersTab,UI,Menu,x,,DMG NUMBERS
-CATUI_DMGNumbersGenerals,UI,Menu,x,,GENERAL
-CATUI_DMGNumberColors,UI,ModSettings,x,,DMG Number Colors
-CATUI_DMGNumberColorsDesc,UI,ModSettings,,,OFF - Vanilla damage number appearance. ON - Use CATUI damage color and optional outline.\n\n\n\n[06C713]CHANGES TO THIS SETTING WILL NOT REQUIRE A FULL GAME RESTART.
-CATUI_DMGOutline,UI,ModSettings,x,,Text Outline
-CATUI_DMGOutlineDesc,UI,ModSettings,,,Optional outline for CATUI damage numbers. Disabled by default.\n\n\n\n[06C713]CHANGES TO THIS SETTING WILL NOT REQUIRE A FULL GAME RESTART.
-CATUI_DMGOutlineThickness,UI,ModSettings,x,,Outline Thickness
-CATUI_DMGOutlineThicknessDesc,UI,ModSettings,,,Outline thickness from 1 to 4. Only applies when Text Outline is ON.\n\n\n\n[06C713]CHANGES TO THIS SETTING WILL NOT REQUIRE A FULL GAME RESTART.
-CATUI_DMGTextSize,UI,ModSettings,x,,Damage Text Size
-CATUI_DMGTextSizeDesc,UI,ModSettings,,,Damage number text size in percent. 100% keeps the original game size. Applies only when DMG Number Colors is enabled.\n\n\n\n[06C713]CHANGES TO THIS SETTING WILL NOT REQUIRE A FULL GAME RESTART.
-CATUI_DMGColorsCategory,UI,Menu,x,,DMG COLORS
-CATUI_DMGNumberColor,UI,ModSettings,x,,Damage Color
-CATUI_DMGNumberColorDesc,UI,ModSettings,,,Color used for damage numbers when DMG Number Colors is ON. Default: white.\n\n\n\n[06C713]CHANGES TO THIS SETTING WILL NOT REQUIRE A FULL GAME RESTART.
-CATUI_DMGOutlineColor,UI,ModSettings,x,,Outline Color
-CATUI_DMGOutlineColorDesc,UI,ModSettings,,,Color of the outline. Default: black.\n\n\n\n[06C713]CHANGES TO THIS SETTING WILL NOT REQUIRE A FULL GAME RESTART.
+CATUI_DMGNumbersTab,UI,Menu,x,,DMG NUMBERS,LICZBY OBRAŻEŃ
+CATUI_DMGNumbersGenerals,UI,Menu,x,,GENERAL,OGÓLNE
+CATUI_DMGNumberColors,UI,ModSettings,x,,DMG Number Colors,Kolory liczb obrażeń
+CATUI_DMGNumberColorsDesc,UI,ModSettings,,,OFF - Vanilla damage number appearance. ON - Use CATUI damage color and optional outline.\n\n\n\n[06C713]CHANGES TO THIS SETTING WILL NOT REQUIRE A FULL GAME RESTART.,False – Domyślny wygląd liczb obrażeń z gry.\nTrue – Używa kolorów obrażeń CATUI i opcjonalnego obramowania.\n\n\n[06C713]ZMIANA TEGO USTAWIENIA NIE WYMAGA PONOWNEGO URUCHOMIENIA GRY.
+CATUI_DMGOutline,UI,ModSettings,x,,Text Outline,Obramowanie tekstu
+CATUI_DMGOutlineDesc,UI,ModSettings,,,Optional outline for CATUI damage numbers. Disabled by default.\n\n\n\n[06C713]CHANGES TO THIS SETTING WILL NOT REQUIRE A FULL GAME RESTART.,Opcjonalne obramowanie liczb obrażeń CATUI. Domyślnie wyłączone.\n\n\n\n[06C713]ZMIANA TEGO USTAWIENIA NIE WYMAGA PONOWNEGO URUCHOMIENIA GRY.
+CATUI_DMGOutlineThickness,UI,ModSettings,x,,Outline Thickness,Grubość obramowania
+CATUI_DMGOutlineThicknessDesc,UI,ModSettings,,,Outline thickness from 1 to 4. Only applies when Text Outline is ON.\n\n\n\n[06C713]CHANGES TO THIS SETTING WILL NOT REQUIRE A FULL GAME RESTART.,"Grubość obramowania od 1 do 4. Działa tylko wtedy, gdy opcja Obramowanie tekstu jest włączona.\n\n\n\n[06C713]ZMIANA TEGO USTAWIENIA NIE WYMAGA PONOWNEGO URUCHOMIENIA GRY."
+CATUI_DMGTextSize,UI,ModSettings,x,,Damage Text Size,Rozmiar Tekstu Obrażeń
+CATUI_DMGTextSizeDesc,UI,ModSettings,,,Damage number text size in percent. 100% keeps the original game size. Applies only when DMG Number Colors is enabled.\n\n\n\n[06C713]CHANGES TO THIS SETTING WILL NOT REQUIRE A FULL GAME RESTART.,"Rozmiar tekstu liczb obrażeń wyrażony w procentach. Wartość 100% oznacza oryginalny rozmiar z gry. Opcja działa tylko wtedy, gdy włączone jest ustawienie Kolory Liczb Obrażeń.\n\n\n\n[06C713]ZMIANA TEGO USTAWIENIA NIE WYMAGA PONOWNEGO URUCHOMIENIA GRY."
+CATUI_DMGColorsCategory,UI,Menu,x,,DMG COLORS,KOLORY OBRAŻEŃ
+CATUI_DMGNumberColor,UI,ModSettings,x,,Damage Color,Kolor Obrażeń
+CATUI_DMGNumberColorDesc,UI,ModSettings,,,Color used for damage numbers when DMG Number Colors is ON. Default: white.\n\n\n\n[06C713]CHANGES TO THIS SETTING WILL NOT REQUIRE A FULL GAME RESTART.,"Kolor używany dla liczb obrażeń, gdy włączona jest opcja KOLORY LICZB OBRAŻEŃ. Domyślnie: biały.\n\n\n\n[06C713]ZMIANA TEGO USTAWIENIA NIE WYMAGA PONOWNEGO URUCHOMIENIA GRY."
+CATUI_DMGOutlineColor,UI,ModSettings,x,,Outline Color,Kolor Obramowania
+CATUI_DMGOutlineColorDesc,UI,ModSettings,,,Color of the outline. Default: black.\n\n\n\n[06C713]CHANGES TO THIS SETTING WILL NOT REQUIRE A FULL GAME RESTART.,Kolor obramowania. Domyślnie: czarny.\n\n\n\n[06C713]ZMIANA TEGO USTAWIENIA NIE WYMAGA PONOWNEGO URUCHOMIENIA GRY.
 
-CATUI_UIPartsTab,UI,ModSettings,,,UI Parts
-CATUI_UIPartsCategory,UI,ModSettings,,,HUD Visibility
-CATUI_UI_LocationText,UI,ModSettings,,,Location Text
-CATUI_UI_LocationTextDesc,UI,ModSettings,,,Show or hide location text in the HUD.\n\n\n\n[06C713]CHANGES TO THIS SETTING WILL NOT REQUIRE A FULL GAME RESTART.
-CATUI_UI_ActiveChallenges,UI,ModSettings,,,Active Challenges
-CATUI_UI_ActiveChallengesDesc,UI,ModSettings,,,Show or hide active challenges in the HUD.\n\n\n\n[06C713]CHANGES TO THIS SETTING WILL NOT REQUIRE A FULL GAME RESTART.
-CATUI_UI_ActiveItemName,UI,ModSettings,,,Active Item In Hand
-CATUI_UI_ActiveItemNameDesc,UI,ModSettings,,,Show or hide active item in hand in the HUD.\n\n\n\n[06C713]CHANGES TO THIS SETTING WILL NOT REQUIRE A FULL GAME RESTART.
-CATUI_UI_GameStage,UI,ModSettings,,,Game Stage
-CATUI_UI_GameStageDesc,UI,ModSettings,,,Show or hide game stage in the HUD.\n\n\n\n[06C713]CHANGES TO THIS SETTING WILL NOT REQUIRE A FULL GAME RESTART.
-CATUI_UI_LootStage,UI,ModSettings,,,Loot Stage
-CATUI_UI_LootStageDesc,UI,ModSettings,,,Show or hide loot stage in the HUD.\n\n\n\n[06C713]CHANGES TO THIS SETTING WILL NOT REQUIRE A FULL GAME RESTART.
-CATUI_UI_Temperature,UI,ModSettings,,,Temperature
-CATUI_UI_TemperatureDesc,UI,ModSettings,,,Show or hide temperature in the HUD.\n\n\n\n[06C713]CHANGES TO THIS SETTING WILL NOT REQUIRE A FULL GAME RESTART.
-CATUI_UI_PlayerSpeed,UI,ModSettings,,,Player Speed
-CATUI_UI_PlayerSpeedDesc,UI,ModSettings,,,Show or hide player speed in the HUD.\n\n\n\n[06C713]CHANGES TO THIS SETTING WILL NOT REQUIRE A FULL GAME RESTART.
-CATUI_UI_SkillPoints,UI,ModSettings,,,Available Skill Points
-CATUI_UI_SkillPointsDesc,UI,ModSettings,,,Show or hide available skill points in the HUD.\n\n\n\n[06C713]CHANGES TO THIS SETTING WILL NOT REQUIRE A FULL GAME RESTART.
-CATUI_UI_ZombieKills,UI,ModSettings,,,Zombie Kills
-CATUI_UI_ZombieKillsDesc,UI,ModSettings,,,Show or hide zombie kills in the HUD.\n\n\n\n[06C713]CHANGES TO THIS SETTING WILL NOT REQUIRE A FULL GAME RESTART.
-CATUI_UI_TimeDay,UI,ModSettings,,,Time / Day
-CATUI_UI_TimeDayDesc,UI,ModSettings,,,Show or hide time / day in the HUD.\n\n\n\n[06C713]CHANGES TO THIS SETTING WILL NOT REQUIRE A FULL GAME RESTART.
-CATUI_UI_AirDropTimer,UI,ModSettings,,,Airdrop Timer
-CATUI_UI_AirDropTimerDesc,UI,ModSettings,,,Show or hide the airdrop countdown in the bottom-left HUD.\n\n\n\n[06C713]CHANGES TO THIS SETTING WILL NOT REQUIRE A FULL GAME RESTART.
-CATUI_UI_TraderBuying,UI,ModSettings,,,Trader Buying Bonus
-CATUI_UI_TraderBuyingDesc,UI,ModSettings,,,Show or hide the trader buying discount in the bottom-left HUD.\n\n\n\n[06C713]CHANGES TO THIS SETTING WILL NOT REQUIRE A FULL GAME RESTART.
-CATUI_UI_TraderSelling,UI,ModSettings,,,Trader Selling Bonus
-CATUI_UI_TraderSellingDesc,UI,ModSettings,,,Show or hide the trader selling bonus in the bottom-left HUD.\n\n\n\n[06C713]CHANGES TO THIS SETTING WILL NOT REQUIRE A FULL GAME RESTART.
+CATUI_UIPartsTab,UI,ModSettings,,,UI Parts,Elementy Interfejsu Użytkownika
+CATUI_UIPartsCategory,UI,ModSettings,,,HUD Visibility,Widoczność HUD-ÓW
+CATUI_UI_LocationText,UI,ModSettings,,,Location Text,Tekst Lokalizacji
+CATUI_UI_LocationTextDesc,UI,ModSettings,,,Show or hide location text in the HUD.\n\n\n\n[06C713]CHANGES TO THIS SETTING WILL NOT REQUIRE A FULL GAME RESTART.,Pokazuje lub ukrywa tekst lokalizacji w interfejsie HUD.\n\n\n\n[06C713]ZMIANA TEGO USTAWIENIA NIE WYMAGA PONOWNEGO URUCHOMIENIA GRY.
+CATUI_UI_ActiveChallenges,UI,ModSettings,,,Active Challenges,Aktywne Wyzwania
+CATUI_UI_ActiveChallengesDesc,UI,ModSettings,,,Show or hide active challenges in the HUD.\n\n\n\n[06C713]CHANGES TO THIS SETTING WILL NOT REQUIRE A FULL GAME RESTART.,Pokazuje lub ukrywa aktywne wyzwania w interfejsie HUD.\n\n\n\n[06C713]ZMIANA TEGO USTAWIENIA NIE WYMAGA PONOWNEGO URUCHOMIENIA GRY.
+CATUI_UI_ActiveItemName,UI,ModSettings,,,Active Item In Hand,Aktualnie Trzymany Przedmiot
+CATUI_UI_ActiveItemNameDesc,UI,ModSettings,,,Show or hide active item in hand in the HUD.\n\n\n\n[06C713]CHANGES TO THIS SETTING WILL NOT REQUIRE A FULL GAME RESTART.,Pokazuje lub ukrywa aktualnie trzymany przedmiot w interfejsie HUD.\n\n\n\n[06C713]ZMIANA TEGO USTAWIENIA NIE WYMAGA PONOWNEGO URUCHOMIENIA GRY.
+CATUI_UI_GameStage,UI,ModSettings,,,Game Stage,POZIOM ROZWOJU GRACZA
+CATUI_UI_GameStageDesc,UI,ModSettings,,,Show or hide game stage in the HUD.\n\n\n\n[06C713]CHANGES TO THIS SETTING WILL NOT REQUIRE A FULL GAME RESTART.,Pokazuje lub ukrywa poziom rozwoju gracza w interfejsie HUD.\n\n\n\n[06C713]ZMIANA TEGO USTAWIENIA NIE WYMAGA PONOWNEGO URUCHOMIENIA GRY.
+CATUI_UI_LootStage,UI,ModSettings,,,Loot Stage,Poziom Łupów
+CATUI_UI_LootStageDesc,UI,ModSettings,,,Show or hide loot stage in the HUD.\n\n\n\n[06C713]CHANGES TO THIS SETTING WILL NOT REQUIRE A FULL GAME RESTART.,Pokazuje lub ukrywa poziom łupów w interfejsie HUD.\n\n\n\n[06C713]ZMIANA TEGO USTAWIENIA NIE WYMAGA PONOWNEGO URUCHOMIENIA GRY.
+CATUI_UI_Temperature,UI,ModSettings,,,Temperature,Temperatura
+CATUI_UI_TemperatureDesc,UI,ModSettings,,,Show or hide temperature in the HUD.\n\n\n\n[06C713]CHANGES TO THIS SETTING WILL NOT REQUIRE A FULL GAME RESTART.,Pokazuje lub ukrywa temperaturę w interfejsie HUD.\n\n\n\n[06C713]ZMIANA TEGO USTAWIENIA NIE WYMAGA PONOWNEGO URUCHOMIENIA GRY.
+CATUI_UI_PlayerSpeed,UI,ModSettings,,,Player Speed,Prędkość gracza
+CATUI_UI_PlayerSpeedDesc,UI,ModSettings,,,Show or hide player speed in the HUD.\n\n\n\n[06C713]CHANGES TO THIS SETTING WILL NOT REQUIRE A FULL GAME RESTART.,Pokazuje lub ukrywa prędkość gracza w interfejsie HUD.\n\n\n\n[06C713]ZMIANA TEGO USTAWIENIA NIE WYMAGA PONOWNEGO URUCHOMIENIA GRY.
+CATUI_UI_SkillPoints,UI,ModSettings,,,Available Skill Points,Dostępne Punkty Umiejętności
+CATUI_UI_SkillPointsDesc,UI,ModSettings,,,Show or hide available skill points in the HUD.\n\n\n\n[06C713]CHANGES TO THIS SETTING WILL NOT REQUIRE A FULL GAME RESTART.,Pokazuje lub ukrywa dostępne punkty umiejętności w interfejsie HUD.\n\n\n\n[06C713]ZMIANA TEGO USTAWIENIA NIE WYMAGA PONOWNEGO URUCHOMIENIA GRY.
+CATUI_UI_ZombieKills,UI,ModSettings,,,Zombie Kills,Zabite Zombie
+CATUI_UI_ZombieKillsDesc,UI,ModSettings,,,Show or hide zombie kills in the HUD.\n\n\n\n[06C713]CHANGES TO THIS SETTING WILL NOT REQUIRE A FULL GAME RESTART.,Pokazuje lub ukrywa liczbę zabitych zombie w interfejsie HUD.\n\n\n\n[06C713]ZMIANA TEGO USTAWIENIA NIE WYMAGA PONOWNEGO URUCHOMIENIA GRY.
+CATUI_UI_TimeDay,UI,ModSettings,,,Time / Day,Czas / Dzień
+CATUI_UI_TimeDayDesc,UI,ModSettings,,,Show or hide time / day in the HUD.\n\n\n\n[06C713]CHANGES TO THIS SETTING WILL NOT REQUIRE A FULL GAME RESTART.,Pokazuje lub ukrywa czas i dzień w interfejsie HUD.\n\n\n\n[06C713]ZMIANA TEGO USTAWIENIA NIE WYMAGA PONOWNEGO URUCHOMIENIA GRY.
+CATUI_UI_AirDropTimer,UI,ModSettings,,,Airdrop Timer,Odliczanie do zrzutu zaopatrzenia
+CATUI_UI_AirDropTimerDesc,UI,ModSettings,,,Show or hide the airdrop countdown in the bottom-left HUD.\n\n\n\n[06C713]CHANGES TO THIS SETTING WILL NOT REQUIRE A FULL GAME RESTART.,Pokazuje lub ukrywa odliczanie do zrzutu zaopatrzenia w lewym dolnym rogu interfejsu HUD.\n\n\n\n[06C713]ZMIANA TEGO USTAWIENIA NIE WYMAGA PONOWNEGO URUCHOMIENIA GRY.
+CATUI_UI_TraderBuying,UI,ModSettings,,,Trader Buying Bonus,Premia do ceny skupu u handlarza
+CATUI_UI_TraderBuyingDesc,UI,ModSettings,,,Show or hide the trader buying discount in the bottom-left HUD.\n\n\n\n[06C713]CHANGES TO THIS SETTING WILL NOT REQUIRE A FULL GAME RESTART.,Pokazuje lub ukrywa premię do ceny skupu u handlarza w lewym dolnym rogu interfejsu HUD.\n\n\n\n[06C713]ZMIANA TEGO USTAWIENIA NIE WYMAGA PONOWNEGO URUCHOMIENIA GRY.
+CATUI_UI_TraderSelling,UI,ModSettings,,,Trader Selling Bonus,Premia do rabatu u handlarza
+CATUI_UI_TraderSellingDesc,UI,ModSettings,,,Show or hide the trader selling bonus in the bottom-left HUD.\n\n\n\n[06C713]CHANGES TO THIS SETTING WILL NOT REQUIRE A FULL GAME RESTART.,Pokazuje lub ukrywa premię do rabatu u handlarza w lewym dolnym rogu interfejsu HUD.\n\n\n\n[06C713]ZMIANA TEGO USTAWIENIA NIE WYMAGA PONOWNEGO URUCHOMIENIA GRY.
 
-CATUI_ModSettingsGeneralTooltip,UI,ModSettings,,,CATUI general settings.
-CATUI_ModSettingsCategoryTooltip,UI,ModSettings,,,CATUI settings category.
-CATUI_NormalZombieBackgroundStyle,UI,ModSettings,,,Background Style
-CATUI_NormalZombieBackgroundStyleDesc,UI,ModSettings,,,Example selector only. Does not change the HP bar appearance yet.
-CATUI_NormalZombieBackgroundStyle_default,UI,ModSettings,,,Default
-CATUI_NormalZombieBackgroundStyle_style1,UI,ModSettings,,,Style 1
-CATUI_NormalZombieBackgroundStyle_style2,UI,ModSettings,,,Style 2
-CATUI_NormalZombieBackgroundStyle_style3,UI,ModSettings,,,Style 3
-CATUI_BindingsTab,UI,ModSettings,,,BINDINGS
-CATUI_BindingsQuantityCategory,UI,ModSettings,,,QUANTITY TRANSFER
-CATUI_BindingsSmartCategory,UI,ModSettings,,,SMART SHORTCUTS
-CATUI_BindQuantityKey,UI,ModSettings,,,Open window - hold
-CATUI_BindQuantityKeyDesc,UI,ModSettings,,,"Optional key you hold for the Quantity Transfer shortcut (default ALT).\nRemove this binding to use the Press binding alone, for example only MMB or only a keyboard key.\n\nQuantity Transfer must be enabled in the General tab."
-CATUI_BindQuantityMouse,UI,ModSettings,,,Open window - press
-CATUI_BindQuantityMouseDesc,UI,ModSettings,,,"Mouse button or key that opens the Quantity Transfer window over the hovered item slot (default RMB).\nLMB or RMB alone are not allowed, they need a Hold key.\n\nRemove this binding to disable the shortcut."
-CATUI_BindPriorityQueue,UI,ModSettings,,,Priority queue
-CATUI_BindPriorityQueueDesc,UI,ModSettings,,,"Hold this key while crafting or repairing to put the item at the start of the crafting queue (default SHIFT).\n\nRemove the binding to disable the shortcut."
-CATUI_BindLockKey,UI,ModSettings,,,Lock slots - hold
-CATUI_BindLockKeyDesc,UI,ModSettings,,,"Key you hold to lock or unlock an inventory or container slot (default ALT).\nRequired, because LMB or RMB alone would block normal clicking."
-CATUI_BindLockMouse,UI,ModSettings,,,Lock slots - press
-CATUI_BindLockMouseDesc,UI,ModSettings,,,"Mouse button that locks or unlocks the clicked slot while the Hold key is held (default LMB). Only LMB and RMB work on slots.\n\nIf Quantity Transfer uses the same combination, Quantity Transfer takes priority.\nRemove this binding to disable the shortcut."
-CATUI_BindDroneInventory,UI,ModSettings,,,Open drone inventory
-CATUI_BindDroneInventoryDesc,UI,ModSettings,,,"Opens the inventory of your drone from anywhere (default ALT + B).\nKey combinations like ALT + B can be set: hold the modifier, press the key and release both.\n\nRemove the binding to disable the shortcut."
+CATUI_ModSettingsGeneralTooltip,UI,ModSettings,,,CATUI general settings.,Ogólne ustawienia CATUI.
+CATUI_ModSettingsCategoryTooltip,UI,ModSettings,,,CATUI settings category.,Kategoria ustawień CATUI.
+CATUI_NormalZombieBackgroundStyle,UI,ModSettings,,,Background Style,Styl tła.
+CATUI_NormalZombieBackgroundStyleDesc,UI,ModSettings,,,Example selector only. Does not change the HP bar appearance yet.,Tylko przykładowy selektor. Na razie nie zmienia wyglądu paska zdrowia.
+CATUI_NormalZombieBackgroundStyle_default,UI,ModSettings,,,Default,Dmomyślny
+CATUI_NormalZombieBackgroundStyle_style1,UI,ModSettings,,,Style 1,Styl 1
+CATUI_NormalZombieBackgroundStyle_style2,UI,ModSettings,,,Style 2,Styl 2
+CATUI_NormalZombieBackgroundStyle_style3,UI,ModSettings,,,Style 3,Styl 2
+CATUI_BindingsTab,UI,ModSettings,,,BINDINGS,PRZYPISANIA Klawiszy
+CATUI_BindingsQuantityCategory,UI,ModSettings,,,QUANTITY TRANSFER,PRZENOSZENIE OKREŚLONEJ ILOŚCI PRZEDMIOTÓW
+CATUI_BindingsSmartCategory,UI,ModSettings,,,SMART SHORTCUTS,INTELIGENTNE SKRÓTY Klawiszowe
+CATUI_BindQuantityKey,UI,ModSettings,,,Open window - hold,Otwórz okno – przytrzymaj
+CATUI_BindQuantityKeyDesc,UI,ModSettings,,,"Optional key you hold for the Quantity Transfer shortcut (default ALT).\nRemove this binding to use the Press binding alone, for example only MMB or only a keyboard key.\n\nQuantity Transfer must be enabled in the General tab.","Opcjonalny klawisz przytrzymywany podczas korzystania ze skrótu przenoszenia określonej ilości przedmiotów (domyślnie ALT).\nUsuń to przypisanie, aby korzystać wyłącznie ze skrótu aktywowanego naciśnięciem klawisza, np. tylko MMB lub samego klawisza na klawiaturze.\n\nOpcja PRZENOSZENIE musi być włączona w zakładce OGÓLNE."
+CATUI_BindQuantityMouse,UI,ModSettings,,,Open window - press,Otwórz okno – naciśnij
+CATUI_BindQuantityMouseDesc,UI,ModSettings,,,"Mouse button or key that opens the Quantity Transfer window over the hovered item slot (default RMB).\nLMB or RMB alone are not allowed, they need a Hold key.\n\nRemove this binding to disable the shortcut.","Przycisk myszy lub klawisz otwierający okno przenoszenia określonej ilości przedmiotów nad wskazanym slotem ekwipunku (domyślnie RMB).\nSamo LMB lub RMB jest niedozwolone – wymagane jest przypisanie dodatkowego klawisza do przytrzymania (HOLD).\n\nUsuń to przypisanie, aby wyłączyć skrót klawiszowy."
+CATUI_BindPriorityQueue,UI,ModSettings,,,Priority queue,Kolejka priorytetowa
+CATUI_BindPriorityQueueDesc,UI,ModSettings,,,"Hold this key while crafting or repairing to put the item at the start of the crafting queue (default SHIFT).\n\nRemove the binding to disable the shortcut.","Przytrzymaj ten klawisz podczas wytwarzania lub naprawiania, aby umieścić przedmiot na początku kolejki wytwarzania (domyślnie SHIFT).\n\nUsuń to przypisanie, aby wyłączyć skrót klawiszowy."
+CATUI_BindLockKey,UI,ModSettings,,,Lock slots - hold,Blokowanie slotów – przytrzymaj
+CATUI_BindLockKeyDesc,UI,ModSettings,,,"Key you hold to lock or unlock an inventory or container slot (default ALT).\nRequired, because LMB or RMB alone would block normal clicking.","Klawisz przytrzymywany podczas blokowania lub odblokowywania slotu w ekwipunku lub pojemniku (domyślnie ALT).\nWymagany, ponieważ samo LMB lub RMB blokowałoby normalne klikanie."
+CATUI_BindLockMouse,UI,ModSettings,,,Lock slots - press,Blokowanie slotów – naciśnij
+CATUI_BindLockMouseDesc,UI,ModSettings,,,"Mouse button that locks or unlocks the clicked slot while the Hold key is held (default LMB). Only LMB and RMB work on slots.\n\nIf Quantity Transfer uses the same combination, Quantity Transfer takes priority.\nRemove this binding to disable the shortcut.","Przycisk myszy, który blokuje lub odblokowuje kliknięty slot podczas przytrzymywania przypisanego klawisza (domyślnie LMB). Do obsługi slotów można używać wyłącznie LMB i RMB.\n\nJeśli funkcja PRZENOSZENIA OKREŚLONEJ ILOŚCI PRZEDMIOTÓW korzysta z tej samej kombinacji klawiszy, ma ona pierwszeństwo.\nUsuń to przypisanie, aby wyłączyć skrót klawiszowy."
+CATUI_BindDroneInventory,UI,ModSettings,,,Open drone inventory,Otwórz ekwipunek drona
+CATUI_BindDroneInventoryDesc,UI,ModSettings,,,"Opens the inventory of your drone from anywhere (default ALT + B).\nKey combinations like ALT + B can be set: hold the modifier, press the key and release both.\n\nRemove the binding to disable the shortcut.","Otwiera ekwipunek drona z dowolnego miejsca (domyślnie ALT + B).\nKombinacje klawiszy, takie jak ALT + B, można ustawić w następujący sposób: przytrzymaj klawisz modyfikujący, naciśnij drugi klawisz, a następnie zwolnij oba.\n\nUsuń to przypisanie, aby wyłączyć skrót klawiszowy."
