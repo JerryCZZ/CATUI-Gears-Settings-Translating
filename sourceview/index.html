@@ -201,8 +201,7 @@ function preview(text) {
   for (const p of parts) {
     if (/^\[[0-9A-Fa-f]{6}\]$/.test(p)) { html += `<span style="color:#${p.slice(1, 7)}">`; depth++; }
     else if (p === '[-]') { if (depth) { html += '</span>'; depth--; } }
-    else html += esc(p).replace(/
-/g, '<br>');
+    else html += esc(p).replace(/\\n/g, '<br>');
   }
   return html + '</span>'.repeat(depth);
 }
@@ -263,9 +262,7 @@ function buildOutputJs() {
     }
   });
   lines.push('};');
-  return lines.join('
-') + '
-';
+  return lines.join('\n');
 }
 
 function updateCard(card, key) {
